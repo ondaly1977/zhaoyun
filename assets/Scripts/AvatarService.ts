@@ -25,7 +25,7 @@ const f = PlayerSaveService;
 var h = "cdyyg_avatar_system_v1";
 var m = "textures/headicon";
 var k = "001";
-var S = "001";
+var S = "005";
 var I = Array.from({length:24},(function(e,t){return String(t+1).padStart(3,"0")}));
 var g = Array.from({length:6},(function(e,t){return String(t+1).padStart(3,"0")}));
 var A = new Set(["001","002","003","005","017","018","019","020","021","022","023","024"]);
@@ -50,7 +50,7 @@ function _(e,t,r){var n=p[e];return{id:e,name:T(e),subtitle:R(e),description:C(e
 function O(){var e=I.filter((function(e){return P(e)}));return e.map((function(t,r){return _(t,r+1,e.length)}))}
 function H(e,t){var r,n,a,i=F[e];return{id:e,name:null!=(r=null==i?void 0:i.name)?r:"皮肤"+t,subtitle:null!=(n=null==i?void 0:i.subtitle)?n:1===t?"默认皮肤":"取经装扮",description:null!=(a=null==i?void 0:i.description)?a:1===t?"默认开启的角色皮肤。":"收集皮肤碎片后可解锁使用。",runSheetPath:"textures/run/run"+String(t).padStart(2,"0")+"/spriteFrame",requiredFragments:1===t?0:20,order:t}}
 function D(){return g.map((function(e,t){return H(e,t+1)}))}
-function L(e){var t=e,r={};if(null!=t&&t.fragmentsByAvatarId&&"object"==typeof t.fragmentsByAvatarId)for(var n=0,a=Object.entries(t.fragmentsByAvatarId);n<a.length;n++){var i=a[n],s=i[0],d=i[1],u=w(s);u&&(r[u]=Math.max(0,Math.floor(Number(d)||0)))}var c=new Set([k]);Array.isArray(null==t?void 0:t.unlockedAvatarIds)&&t.unlockedAvatarIds.forEach((function(e){var t=w(e);t&&c.add(t)}));var o=w(null==t?void 0:t.selectedAvatarId)||k;c.has(o)||c.add(k);var l=new Set([S]);Array.isArray(null==t?void 0:t.unlockedSkinIds)&&t.unlockedSkinIds.forEach((function(e){var t=B(e);t&&l.add(t)}));var v=B(null==t?void 0:t.selectedSkinId)||S;return{version:Math.max(0,Math.floor(Number(null==t?void 0:t.version)||0)),selectedAvatarId:c.has(o)?o:k,selectedSkinId:l.has(v)?v:S,fragmentsByAvatarId:r,unlockedAvatarIds:U(c),unlockedSkinIds:U(l)}}
+function L(e){var t=e,r={};if(null!=t&&t.fragmentsByAvatarId&&"object"==typeof t.fragmentsByAvatarId)for(var n=0,a=Object.entries(t.fragmentsByAvatarId);n<a.length;n++){var i=a[n],s=i[0],d=i[1],u=w(s);u&&(r[u]=Math.max(0,Math.floor(Number(d)||0)))}var c=new Set([k]);Array.isArray(null==t?void 0:t.unlockedAvatarIds)&&t.unlockedAvatarIds.forEach((function(e){var t=w(e);t&&c.add(t)}));var o=w(null==t?void 0:t.selectedAvatarId)||k;c.has(o)||c.add(k);var l=new Set([S]);Array.isArray(null==t?void 0:t.unlockedSkinIds)&&t.unlockedSkinIds.forEach((function(e){var t=B(e);t&&l.add(t)}));var v=B(null==t?void 0:t.selectedSkinId)||S;v="001"===v&&"001"!==S?S:v;return{version:Math.max(0,Math.floor(Number(null==t?void 0:t.version)||0)),selectedAvatarId:c.has(o)?o:k,selectedSkinId:l.has(v)?v:S,fragmentsByAvatarId:r,unlockedAvatarIds:U(c),unlockedSkinIds:U(l)}}
 function j(e){return{selectedAvatarId:e.selectedAvatarId,selectedSkinId:e.selectedSkinId,fragmentsByAvatarId:r({},e.fragmentsByAvatarId),unlockedAvatarIds:[].concat(e.unlockedAvatarIds),unlockedSkinIds:[].concat(e.unlockedSkinIds)}}
 function G(e,t){if(t<=1)return 0;var r=Number.isFinite(e)?e:Math.random();return Math.max(0,Math.min(t-1,Math.floor(Math.max(0,Math.min(.999999,r))*t)))}
 

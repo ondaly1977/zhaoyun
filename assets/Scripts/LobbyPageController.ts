@@ -1348,6 +1348,7 @@ export class LobbyPageController extends Component {
                         break
                     }return t.abrupt("return");
                     case 4:if(i=tt.getSelectedSkinRunSheetPath(),e||i!==this.masterRunSheetPath||!(this.masterFrames.length>0)){
+                    //case 4:if(i="textures/run/run05/spriteFrame",e||i!==this.masterRunSheetPath||!(this.masterFrames.length>0)){
                         t.next=7;
                         break
                     }return t.abrupt("return");
