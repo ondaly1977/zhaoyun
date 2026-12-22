@@ -5,14 +5,16 @@ import { cclegacy } from 'cc';
 const n = cclegacy;
 
 var a = new Set(["active_tcl","active_pgb","Passive_zhf"]);
-var t = {enableHuaguoshanDefense:!0,enableHyakkiYagyo:!0,enableMoneyTree:!0,enable20260705DeferredBattleItems:!0,enableGoldShovelPantaoReward:!0,enableBossSurvivalMinionSpawns20260705:!0,enableShasengWaveTargetLimit20260705:!0,enableWeaponFragmentSystem:!0,enableAvatarSystem:!0,enableAvatarDrop:!0,enableDeityUpgradeSystem:!0,enableResultPageRewardRedesign:!0,enableExpiredShopItemRetention:!1,enableBattleCallOutSystem:!0,enableRewardedAdRewards:!1};
+var t = {forceLobbyOnStartup:!0,enableHuaguoshanDefense:!1,enableHyakkiYagyo:!0,enableLobbyExtraEntries:!1,enableMoneyTree:!0,enable20260705DeferredBattleItems:!0,enableGoldShovelPantaoReward:!0,enableBossSurvivalMinionSpawns20260705:!0,enableShasengWaveTargetLimit20260705:!0,enableWeaponFragmentSystem:!0,enableAvatarSystem:!0,enableAvatarDrop:!0,enableDeityUpgradeSystem:!0,enableResultPageRewardRedesign:!0,enableExpiredShopItemRetention:!1,enableBattleCallOutSystem:!0,enableRewardedAdRewards:!1};
 
 function r(e){return t.enable20260705DeferredBattleItems||!a.has(e)}
 function l(){return t.enableWeaponFragmentSystem}
 
-export const ReleaseFeatureFlags = {enableHuaguoshanDefense:!0,enableHyakkiYagyo:!0,enableMoneyTree:!0,enable20260705DeferredBattleItems:!0,enableGoldShovelPantaoReward:!0,enableBossSurvivalMinionSpawns20260705:!0,enableShasengWaveTargetLimit20260705:!0,enableWeaponFragmentSystem:!0,enableAvatarSystem:!0,enableAvatarDrop:!0,enableDeityUpgradeSystem:!0,enableResultPageRewardRedesign:!0,enableExpiredShopItemRetention:!1,enableBattleCallOutSystem:!0,enableRewardedAdRewards:!1};
+export const ReleaseFeatureFlags = {forceLobbyOnStartup:!0,enableHuaguoshanDefense:!1,enableHyakkiYagyo:!0,enableLobbyExtraEntries:!1,enableMoneyTree:!0,enable20260705DeferredBattleItems:!0,enableGoldShovelPantaoReward:!0,enableBossSurvivalMinionSpawns20260705:!0,enableShasengWaveTargetLimit20260705:!0,enableWeaponFragmentSystem:!0,enableAvatarSystem:!0,enableAvatarDrop:!0,enableDeityUpgradeSystem:!0,enableResultPageRewardRedesign:!0,enableExpiredShopItemRetention:!1,enableBattleCallOutSystem:!0,enableRewardedAdRewards:!1};
 
 export function filterEnabledBattleItemIds(e){return e.filter((function(e){return r(e)}))}
+
+export function isForceLobbyOnStartupEnabled(){return t.forceLobbyOnStartup}
 
 export function isAvatarDropEnabled(){return t.enableAvatarSystem&&t.enableAvatarDrop}
 
@@ -35,6 +37,8 @@ export function isHuaguoshanDefenseEnabled(){return t.enableHuaguoshanDefense}
 export function isHyakkiYagyoEnabled(){return t.enableHyakkiYagyo}
 
 export function isLegacyBattleWeaponDropEnabled(){return!l()}
+
+export function isLobbyExtraEntriesEnabled(){return t.enableLobbyExtraEntries}
 
 export function isMoneyTreeEnabled(){return t.enableMoneyTree}
 

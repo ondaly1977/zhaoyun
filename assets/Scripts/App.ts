@@ -13,7 +13,7 @@ import { AppStartupPreloader } from './AppStartupPreloader';
 import { StaminaService } from './StaminaService';
 import { CloudSaveService } from './CloudSaveService';
 import { MoneyTreeService } from './MoneyTreeService';
-import { isMoneyTreeEnabled } from './ReleaseFeatureFlags';
+import { isForceLobbyOnStartupEnabled, isMoneyTreeEnabled } from './ReleaseFeatureFlags';
 import { installCocosEventOffPatch } from './CocosEventOffPatch';
 import { installCocosGetComponentNullTypeGuard } from './CocosGetComponentNullTypeGuard';
 import { installRuntimeLogFilter } from './RuntimeLog';
@@ -84,7 +84,8 @@ export class App {
                         t.next=21;
                         break
                     }return this.started=!0,null==e.onProgress||e.onProgress(1,"已退出直玩"),t.abrupt("return");
-                    case 21:if(r=u.getFeedLaunchInfo(),i=D(r,this.initialLocalNewUser),a=!!i&&A.allowDirectPlaySandboxBattleEntry(i.trialOrder,i.isLocalNewUser,i.customization),!(o=!a&&!r.isFeedDirect&&"douyin"===u.current.name&&this.initialLocalNewUser)){
+                    case 21:if(isForceLobbyOnStartupEnabled())return t.abrupt("return",this.finishLobbyStartup(e));
+                    if(r=u.getFeedLaunchInfo(),i=D(r,this.initialLocalNewUser),a=!!i&&A.allowDirectPlaySandboxBattleEntry(i.trialOrder,i.isLocalNewUser,i.customization),!(o=!a&&!r.isFeedDirect&&"douyin"===u.current.name&&this.initialLocalNewUser)){
                         t.next=31;
                         break
                     }return t.next=28,this.getStartupPlayerStatusWithinTimeout();

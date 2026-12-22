@@ -3,7 +3,7 @@
 import { inheritsLoose } from './babelHelpers';
 import { cclegacy, _decorator, Button, Node, UITransform, Sprite, Component } from 'cc';
 import { AudioManager } from './AudioManager';
-import { isMoneyTreeEnabled } from './ReleaseFeatureFlags';
+import { isLobbyExtraEntriesEnabled, isMoneyTreeEnabled } from './ReleaseFeatureFlags';
 import { GlobalEventBus } from './EventBus';
 import { MoneyTreeService, MONEY_TREE_CHANGED_EVENT } from './MoneyTreeService';
 import { safeOff, getNodeChildCount } from './NodeChildren';
@@ -59,7 +59,9 @@ export class MoneyTreeEntryController extends Component {
         }
     }
     start() {
-        E()||(d()?(h.init(),this.buttonNode=this.ensureEntry(),this.bindButton(),c.on(y,this.moneyTreeChangedHandler),this.refresh(h.getSnapshot())):this.hideExistingEntry())
+        if(E())return;
+        if(!isLobbyExtraEntriesEnabled()||!d())return void this.hideExistingEntry();
+        h.init(),this.buttonNode=this.ensureEntry(),this.bindButton(),c.on(y,this.moneyTreeChangedHandler),this.refresh(h.getSnapshot())
     }
     onDestroy() {
         c.off(y,this.moneyTreeChangedHandler),p(this.buttonNode,i.EventType.CLICK,this.onTap,this),m(this.buttonNode,S)

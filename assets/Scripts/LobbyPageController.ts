@@ -48,7 +48,7 @@ import { PlaythroughRankingEntryController } from './PlaythroughRankingEntryCont
 import { showLobbyRedPointNotice, hideLobbyRedPointNotice } from './LobbyRedPointNotice';
 import { applySpriteFrameFullCanvas, applySpriteFrameAspectFit } from './SpriteFrameFit';
 import { HuaguoshanDefenseEntryController } from './HuaguoshanDefenseEntryController';
-import { isAvatarSystemEnabled, isMoneyTreeEnabled } from './ReleaseFeatureFlags';
+import { isAvatarSystemEnabled, isForceLobbyOnStartupEnabled, isLobbyExtraEntriesEnabled, isMoneyTreeEnabled } from './ReleaseFeatureFlags';
 import { CreatorProgressService, isCreatorModeEnabled, CREATOR_MAX_CYCLE } from './CreatorProgressService';
 const { ccclass, property } = _decorator;
 
@@ -231,6 +231,7 @@ var mn = "SecondCycleTestButton";
 var yn = dn;
 var fn = cn;
 var bn = ["StartButton","ShopButton",rn,sn,"WheelButton",Ye,"MoneyTreeButton","StaminaRoot","StaminaAddButton","PauseButton",Xe,hn,pn];
+var LOBBY_EXTRA_ENTRY_NODES = ["ShopButton","DeityAtlasButton","BagButton","WheelButton","MoneyTreeButton","AnnouncementButton","DesktopShortcutEntry","PlaythroughRankingEntry"];
 
 @ccclass('LobbyPageController')
 export class LobbyPageController extends Component {
@@ -330,6 +331,7 @@ export class LobbyPageController extends Component {
         return t.apply(this,arguments)
     }
     startLobbyPage() {
+        this.hideExtraLobbyEntries();
         var t=o(s().mark((function t(){
             var e,n=this;
             return s().wrap((function(t){
@@ -393,7 +395,14 @@ export class LobbyPageController extends Component {
             },playCost:function(t){
                 return e.playHuaguoshanStaminaCostPresentation(t)
             }
-        }),null!=this.node.getComponent(Rt)||this.node.addComponent(Rt),null!=this.node.getComponent(Nt)||this.node.addComponent(Nt),null!=this.node.getComponent(xt)||this.node.addComponent(xt),null!=this.node.getComponent(Pt)||this.node.addComponent(Pt),null!=this.node.getComponent(Mt)||this.node.addComponent(Mt)
+        }),null!=this.node.getComponent(Rt)||this.node.addComponent(Rt),null!=this.node.getComponent(Nt)||this.node.addComponent(Nt),!isLobbyExtraEntriesEnabled()||null!=this.node.getComponent(xt)||this.node.addComponent(xt),null!=this.node.getComponent(Pt)||this.node.addComponent(Pt),!isLobbyExtraEntriesEnabled()||null!=this.node.getComponent(Mt)||this.node.addComponent(Mt)
+    }
+    hideExtraLobbyEntries() {
+        if(isLobbyExtraEntriesEnabled())return;
+        for(var t=0; t<LOBBY_EXTRA_ENTRY_NODES.length; t+=1){
+            var e=this.node.getChildByName(LOBBY_EXTRA_ENTRY_NODES[t]);
+            null!=e&&e.isValid&&(e.active=!1)
+        }
     }
     waitForNextDraw() {
         return new Promise((function(t){
@@ -1094,6 +1103,7 @@ export class LobbyPageController extends Component {
         this.chapterProgressLabel=null!=(r=null==E?void 0:E.getComponent(d))?r:null,this.applyChapterProgressLabelStyle(),this.titleRoute.setup(this.node),this.refresh()
     }
     ensureAnnouncementEntry() {
+        if(!isLobbyExtraEntriesEnabled())return;
         var t,e,n,i,a,r,o,s,l=this.node.getChildByName(Ye);
         null!=(t=l)&&t.isValid||((l=new c(Ye)).layer=this.node.layer,this.node.addChild(l));
         var u=null!=(e=l.getComponent(f))?e:l.addComponent(f);
@@ -1192,6 +1202,7 @@ export class LobbyPageController extends Component {
     }
     scheduleDouyinCustomerAcquisitionAutoStart() {
         var t=this;
+        if(isForceLobbyOnStartupEnabled())return;
         pt()&&dt()&&(this.bindDouyinCustomerAcquisitionFastStartWatcher(),this.tryFastStartDouyinCustomerAcquisitionBattle()||this.scheduleOnce((function(){
             t.isDestroyed||t.isStarting||!t.node.isValid||pt()&&dt()&&t.startGame({
                 fast:ct(),playClickSfx:!1
