@@ -1,6 +1,7 @@
 // @ts-nocheck
 // 逆向生成自 chunks:///_virtual/BattleDeitySelectionData.ts（System.register 反编译，局部变量名已混淆）
 import { cclegacy } from 'cc';
+import { isBattleDeitySelectionEnabled } from './ReleaseFeatureFlags';
 
 const t = cclegacy;
 
@@ -21,4 +22,4 @@ export function getBattleDeityRoleColor(e){var t;return null!=(t=a[e])?t:a.收�
 
 export function shouldAutoConfirmFirstTrialDeitySelection(e){var t;return"normal"===(null!=(t=e.mode)?t:"normal")&&1===Math.max(1,Math.floor(Number(e.trialOrder)||1))}
 
-export function shouldShowBattleDeitySelection(e){return Math.max(1,Math.floor(Number(e.trialOrder)||1))>=1}
+export function shouldShowBattleDeitySelection(e){return isBattleDeitySelectionEnabled()&&Math.max(1,Math.floor(Number(e.trialOrder)||1))>=1}

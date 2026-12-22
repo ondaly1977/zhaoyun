@@ -13,15 +13,15 @@
   },
   {
     "__type__": "cc.PrefabInfo",
-    "fileId": "cdyygDeityAtlasPopupPrefabInfo",
+    "fileId": "AKONMYJi5cShAft4we1EeT",
     "instance": null,
     "targetOverrides": null,
     "nestedPrefabInstanceRoots": null,
-    "asset": {
-      "__id__": 0
-    },
     "root": {
       "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
     },
     "_name": "DeityAtlasPopup"
   },
@@ -52,7 +52,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 31
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -167,7 +167,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 32
     },
     "_objFlags": 0,
     "__editorExtras__": {},
@@ -219,7 +219,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 33
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -268,7 +268,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 34
     },
     "_objFlags": 0,
     "__editorExtras__": {},
@@ -317,7 +317,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 35
     },
     "_objFlags": 0,
     "__editorExtras__": {},
@@ -366,7 +366,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 36
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -415,7 +415,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 37
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -461,7 +461,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 38
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -510,7 +510,7 @@
       }
     ],
     "_prefab": {
-      "__id__": 1
+      "__id__": 39
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -549,8 +549,7 @@
       "__id__": 2
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0005"
+      "__id__": 40
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -569,8 +568,7 @@
       "__id__": 3
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0000"
+      "__id__": 41
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -589,8 +587,7 @@
       "__id__": 3
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000i"
+      "__id__": 42
     },
     "screenDim": {
       "__id__": 4
@@ -608,8 +605,7 @@
       "__id__": 4
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0001"
+      "__id__": 43
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -630,8 +626,7 @@
       "__id__": 4
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0002"
+      "__id__": 44
     },
     "_hoverColor": {
       "__type__": "cc.Color",
@@ -662,8 +657,7 @@
       "__id__": 5
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000f"
+      "__id__": 45
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -683,8 +677,7 @@
       "__id__": 5
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000g"
+      "__id__": 46
     },
     "_spriteFrame": {
       "__uuid__": "3bkc/tM4RPQbLbE2liJx2G@f9941"
@@ -704,8 +697,7 @@
       "__id__": 5
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000h"
+      "__id__": 47
     },
     "_hoverColor": {
       "__type__": "cc.Color",
@@ -736,8 +728,7 @@
       "__id__": 6
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0003"
+      "__id__": 48
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -756,8 +747,7 @@
       "__id__": 6
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0004"
+      "__id__": 49
     },
     "_fillColor": {
       "__type__": "cc.Color",
@@ -778,8 +768,7 @@
       "__id__": 7
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0006"
+      "__id__": 50
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -798,8 +787,7 @@
       "__id__": 7
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0007"
+      "__id__": 51
     },
     "_fillColor": {
       "__type__": "cc.Color",
@@ -820,8 +808,7 @@
       "__id__": 8
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0008"
+      "__id__": 52
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -847,8 +834,7 @@
       "__id__": 8
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp0009"
+      "__id__": 53
     },
     "_color": {
       "__type__": "cc.Color",
@@ -870,8 +856,7 @@
       "__id__": 9
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000a"
+      "__id__": 54
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -897,8 +882,7 @@
       "__id__": 9
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000b"
+      "__id__": 55
     },
     "_color": {
       "__type__": "cc.Color",
@@ -920,8 +904,7 @@
       "__id__": 10
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000c"
+      "__id__": 56
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -940,8 +923,7 @@
       "__id__": 11
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000d"
+      "__id__": 57
     },
     "_contentSize": {
       "__type__": "cc.Size",
@@ -960,8 +942,7 @@
       "__id__": 11
     },
     "__prefab": {
-      "__type__": "cc.CompPrefabInfo",
-      "fileId": "cdyygDeityAtlasPopupComp000e"
+      "__id__": 58
     },
     "_fillColor": {
       "__type__": "cc.Color",
@@ -975,5 +956,198 @@
     "_name": "",
     "__editorExtras__": {},
     "_id": "14O+BS9m9CvJUQc2e1OuGs"
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "nBO/xmxsHhaB8oWaKgJ1/m",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "0h9qRsc2gxRTSUtCR7/9hG",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "RZew9EMkm9wPNgRWPHyOo3",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "pzYMuIuhs/A+RCI1DcUMkH",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "5ILn7ZH69DPro6lm+mg1mX",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "59LHIJgLCavRJ+4NbLW9wb",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "5CseHF8xPXBWDDQmOOWxSd",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "uSjcBrdXsyEueDRXjlyzFS",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "fileId": "vMqDriwL9CJqYc83w9ZNQ5",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": null,
+    "root": {
+      "__id__": 3
+    },
+    "asset": {
+      "__id__": 0
+    }
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "W9Fl7HhH4ehbVCmNTp4HE9"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "6jUl4fnAtHRF5icBu8uAl/"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "h3M4biujfFv66rhhPHR0TZ"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "nmDm/sZePxjvMe2Q9Fm733"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "Q1P02Xheenwhffk74xwx1G"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "PTtzoQzmhLW21GvH+at8x3"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "IS27GWZnzdU6daWbdHDQmU"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "mbfBerV9hMeADkXzGMVuON"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "2zRJxDajaSctzlG0tzTWnL"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "Ia3yMNq2nCIGz0yH8SzMYl"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "6cT2IVPXaCovCgcuHHRzFG"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "wV7Id9OtdUQJAhe1V5cWlF"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "GmFVJ9KIOEc6oJ1EwoNROg"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "EGZdfEIUHg6b3RKvvc/C45"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "jJimnCSGB0xGG++/kOxuN3"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "Vk+2gLtwpUkOK2Mq2ajpM3"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "4Mb3GdRK5XIcM5Ehwcbag8"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "Hb1L1pebLffSoZqmbNNwRz"
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "bduwLuMOvuNy65ADLrRokQ"
   }
 ]
