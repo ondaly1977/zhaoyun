@@ -72,17 +72,18 @@ export class BattleSceneFlow {
     [key: string]: any;
     static [key: string]: any;
     constructor(e) {
-        this.trialRepository=new C,this.resultPageNode=null,this.resultPageShowSerial=0,this.reportedResultKeys=new Set,this.deps=e,this.preloadResultPage()
+        this.trialRepository=new C,this.resultPageNode=null,this.resultPageShowSerial=0,this.reportedResultKeys=new Set,this.levelIntroTransitionActive=false,this.battleBackgroundOriginalColor=null,this.deps=e,this.preloadResultPage()
     }
     createLevelIntroBaseLayer() {
         var e=this.deps.context.pageRoot.getChildByName(V);
+        this.setLevelIntroBattleBackgroundTint(false);
         null==e||e.destroy();
         var t=this.getLevelIntroSize(),r=new a(V);
         this.deps.context.ensureTransform(r,t.width,t.height),r.addComponent(i),r.addComponent(s).opacity=255;
         var n=new a("LevelIntroMask");
         this.deps.context.ensureTransform(n,t.width,t.height);
         var u=n.addComponent(o);
-        return u.fillColor=new l(0,0,0,255),u.rect(-t.width/2,-t.height/2,t.width,t.height),u.fill(),r.addChild(n),this.deps.context.pageRoot.addChild(r),r.setSiblingIndex(this.deps.context.getNodeChildCount(this.deps.context.pageRoot)-1),r
+        return u.fillColor=new l(0,0,0,255),u.rect(-t.width/2,-t.height/2,t.width,t.height),u.fill(),r.addChild(n),this.deps.context.pageRoot.addChild(r),r.setSiblingIndex(this.deps.context.getNodeChildCount(this.deps.context.pageRoot)-1),this.setLevelIntroBattleBackgroundTint(true),r
     }
     playLevelIntroTransition(_a0,_a1,_a2) {
         var e=t(r().mark((function e(t,n,a){
@@ -103,7 +104,15 @@ export class BattleSceneFlow {
     }
     destroyLevelIntroBaseLayer(e) {
         var t=null!=e&&e.isValid?e:this.deps.context.pageRoot.getChildByName(V);
-        null!=t&&t.isValid&&t.destroy()
+        null!=t&&t.isValid&&t.destroy(),this.setLevelIntroBattleBackgroundTint(false)
+    }
+    setLevelIntroBattleBackgroundTint(e) {
+        var t=this.deps.backgroundRoot&&this.deps.backgroundRoot.getChildByName(W),r=t&&t.getComponent(R);
+        if(e){
+            this.levelIntroTransitionActive||(this.levelIntroTransitionActive=true,r&&(this.battleBackgroundOriginalColor=r.color.clone(),r.color=new l(0,0,0,255)))
+        }else{
+            this.levelIntroTransitionActive=false,r&&this.battleBackgroundOriginalColor&&(r.color=this.battleBackgroundOriginalColor),this.battleBackgroundOriginalColor=null
+        }
     }
     setupBattleBackground() {
         var e=this;
@@ -501,7 +510,7 @@ export class BattleSceneFlow {
             if(e.isValid&&t.isValid){
                 var u=function(){
                     if(i)return o.clearLevelIntroPresentation(e),t.opacity=255,void l();
-                    e.isValid&&e.destroy(),l()
+                    e.isValid&&e.destroy(),o.setLevelIntroBattleBackgroundTint(false),l()
                 };
                 if(i?f(t).delay(2.23).call(u).start():f(t).delay(1.9300000000000002).to(.3,{
                     opacity:0
@@ -550,7 +559,7 @@ export class BattleSceneFlow {
             var w=o.getChildByName(W);
             w||(w=new a(W),o.addChild(w)),w.setPosition(new h(0,0,0));
             var m=null!=(i=w.getComponent(c))?i:w.addComponent(c),y=null!=(s=w.getComponent(R))?s:w.addComponent(R);
-            y.sizeMode=R.SizeMode.CUSTOM,y.spriteFrame=e,m.setContentSize(f,v),w.setSiblingIndex(0)
+            y.sizeMode=R.SizeMode.CUSTOM,y.spriteFrame=e,this.levelIntroTransitionActive&&(this.battleBackgroundOriginalColor||(this.battleBackgroundOriginalColor=y.color.clone()),y.color=new Color(0,0,0,255)),m.setContentSize(f,v),w.setSiblingIndex(0)
         }
     }
     getWideScreenReferenceWidth() {

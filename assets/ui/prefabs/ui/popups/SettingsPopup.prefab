@@ -1357,7 +1357,7 @@
       "__id__": 150
     },
     "_spriteFrame": {
-      "__uuid__": "38yYxQcQJJyb7Mycn4CUtl@f9941"
+      "__uuid__": "38c98c50-7102-49c9-becc-c9c9f8094b65@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -1376,7 +1376,7 @@
       "__id__": 154
     },
     "_spriteFrame": {
-      "__uuid__": "69DLb8dRRFG789Imny5oQJ@f9941"
+      "__uuid__": "690cb6fc-7514-451b-bf3d-2269f2e68409@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -1395,7 +1395,7 @@
       "__id__": 156
     },
     "_spriteFrame": {
-      "__uuid__": "69DLb8dRRFG789Imny5oQJ@f9941"
+      "__uuid__": "690cb6fc-7514-451b-bf3d-2269f2e68409@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -1490,10 +1490,10 @@
       "__id__": 30
     },
     "toggleOnFrame": {
-      "__uuid__": "69DLb8dRRFG789Imny5oQJ@f9941"
+      "__uuid__": "690cb6fc-7514-451b-bf3d-2269f2e68409@f9941"
     },
     "toggleOffFrame": {
-      "__uuid__": "49ZUFdP/dIP5DZMaSdUZO2@f9941"
+      "__uuid__": "4965415d-3ff7-483f-90d9-31a49d5193b6@f9941"
     }
   },
   {
@@ -1630,7 +1630,7 @@
       "__id__": 112
     },
     "_spriteFrame": {
-      "__uuid__": "65lXL8mu1HmbhsAmU8VKUO@f9941"
+      "__uuid__": "659572fc-9aed-4799-b86c-02653c54a50e@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -1702,7 +1702,7 @@
       "__id__": 115
     },
     "_spriteFrame": {
-      "__uuid__": "abLHIWo/9Eibp2eVVcvHtT@f9941"
+      "__uuid__": "ab2c7216-a3ff-4489-ba76-79555cbc7b53@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -1774,7 +1774,7 @@
       "__id__": 118
     },
     "_spriteFrame": {
-      "__uuid__": "c1/zhrzbBBraQHlokUcPtp@f9941"
+      "__uuid__": "c1ff386b-cdb0-41ad-a407-96891470fb69@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -1949,7 +1949,7 @@
       "__id__": 125
     },
     "_spriteFrame": {
-      "__uuid__": "3bkc/tM4RPQbLbE2liJx2G@f9941"
+      "__uuid__": "3b91cfed-3384-4f41-b2db-136962271d86@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -2376,7 +2376,7 @@
       "__id__": 146
     },
     "_spriteFrame": {
-      "__uuid__": "27UY/S9D1LZbyo9SnzZjxU@f9941"
+      "__uuid__": "27518fd2-f43d-4b65-bca8-f529f3663c54@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
@@ -2414,7 +2414,7 @@
       "__id__": 148
     },
     "_spriteFrame": {
-      "__uuid__": "5e2F29E8pIqJVN5WZpvjeu@f9941"
+      "__uuid__": "5ed85dbd-13ca-48a8-954d-e56669be37ae@f9941"
     },
     "_objFlags": 0,
     "_enabled": true,
