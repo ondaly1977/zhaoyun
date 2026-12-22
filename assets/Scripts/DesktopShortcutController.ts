@@ -251,7 +251,7 @@ export class DesktopShortcutController extends Component {
         n.layer=t.layer,n.addComponent(l).setContentSize(92,92),n.setPosition(0,e,2);
         var i=n.addComponent(d);
         i.sizeMode=d.SizeMode.CUSTOM,t.addChild(n),this.loadSprite("textures/ui/common/icon_tgwzl_desktop/spriteFrame",i,!0),this.createLabel(t,{
-            name:"GameDesktopName",text:"通关我贼溜",width:260,height:36,x:0,y:e-64,fontSize:25,lineHeight:32,color:r.WHITE,outlineColor:O,outlineWidth:2
+            name:"GameDesktopName",text:"取经路上全是妖",width:260,height:36,x:0,y:e-64,fontSize:25,lineHeight:32,color:r.WHITE,outlineColor:O,outlineWidth:2
         })
     }
     createCoinRewardNode(t,e) {

@@ -279,7 +279,7 @@ export class LobbyPageController extends Component {
                 return e.getLobbyPlaythroughHudPosition()
             }
         }),this.trialConfigLoaded=!1,this.masterFrames=[],this.masterFrameTimer=0,this.masterFrameIndex=0,this.masterRunSheetPath="",this.masterRunSheetLoadSerial=0,this.chaserRoot=null,this.chaserNodes=[],this.chaserShadows=[],this.masterShadow=null,this.backgroundLayers=[{
-            key:"top",spritePath:fe,sourceHeight:842,verticalOffset:359,scrollSpeed:28,segmentNodePrefix:ve,baseNode:null,segments:[],scrollOffset:0,loopWidth:0,segmentWidth:0,segmentStartX:0
+            key:"top",spritePath:fe,sourceHeight:875,verticalOffset:342.5,scrollSpeed:28,segmentNodePrefix:ve,baseNode:null,segments:[],scrollOffset:0,loopWidth:0,segmentWidth:0,segmentStartX:0
         },{
             key:"bottom",spritePath:be,sourceHeight:ge,verticalOffset:-253,scrollSpeed:42,segmentNodePrefix:Se,baseNode:null,segments:[],scrollOffset:0,loopWidth:0,segmentWidth:0,segmentStartX:0
         }],this.lobbyLandmarkRoot=null,this.lobbyLandmarkTrackLoopCount=0,this.lobbyLandmarkBaseScale=Number.NaN,this.lobbyLandmarkNodes=[],this.lobbyCraneRoot=null,this.lobbyCraneFrames=[],this.lobbyCraneStates=[],this.lobbyCraneSpawnTimer=0,this.lobbyCraneSerial=0,this.isLayeredLobbyBackgroundReady=!1,this.backgroundLayoutWidth=0,this.backgroundLayoutHeight=0,this.activeBackgroundLayersScratch=[],this.backgroundVisibleSizeScratch={

@@ -234,7 +234,7 @@ export class JingdongPlatform {
             try{
                 var a,l;
                 null==r.shareAppMessage||r.shareAppMessage({
-                    title:null!=(a=e.title)?a:"通关我贼溜",desc:null!=(l=e.desc)?l:"来挑战第一关",imageUrl:e.imageUrl,query:n.bridge.appendShareQuery(n.serializeShareQuery(e.query)),success:function(){
+                    title:null!=(a=e.title)?a:"取经路上全是妖",desc:null!=(l=e.desc)?l:"来挑战第一关",imageUrl:e.imageUrl,query:n.bridge.appendShareQuery(n.serializeShareQuery(e.query)),success:function(){
                         return i(!0)
                     },fail:function(e){
                         console.warn("[JingdongPlatform] shareAppMessage failed",e),i(!1)
