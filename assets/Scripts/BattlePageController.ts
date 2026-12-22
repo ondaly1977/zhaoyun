@@ -1727,7 +1727,7 @@ export class BattlePageController extends Component {
         return t&&(u.allowedHeroRealms=t),"number"==typeof e&&(u.heroCategoryWeightMultiplier=e),"number"==typeof n&&(u.toolCategoryWeightMultiplier=n),r&&(u.heroComboProgressRates=r),"number"==typeof i&&(u.activeHeroComboCount=i),"number"==typeof a&&(u.maxHeroCharsPerHand=a),"boolean"==typeof o&&(u.enableHeroCharPity=o),"boolean"==typeof s&&(u.enableToolPity=s),l&&l.length>0&&(u.extraHeroCharEntries=l),u
     }
     getAllowedHeroRealmsForCurrentRun() {
-
+        return ["di"];
     }
     getVisibleRealmsForCurrentRun() {
         return this.getAllowedHeroRealmsForCurrentRun()
