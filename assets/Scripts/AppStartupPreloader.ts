@@ -31,7 +31,10 @@ export class AppStartupPreloader {
         })),n=r.filter((function(e){
             return!e.required
         }));
-        return this.startOpportunisticLoads(n),this.loadTasks(a,t)
+        var s=this;
+        return this.startOpportunisticLoads(n),"lobby"===e?l.ensureBundle("battle").then((function(){
+            return s.loadTasks(a,t)
+        })):this.loadTasks(a,t)
     }
     static preloadBattleEntry() {
         var e=this;

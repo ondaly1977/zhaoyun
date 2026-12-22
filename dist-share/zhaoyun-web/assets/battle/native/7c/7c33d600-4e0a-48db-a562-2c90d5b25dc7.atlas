@@ -1,0 +1,27 @@
+
+yanluo.png
+size: 355, 79
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+阎罗
+  rotate: true
+  xy: 2, 2
+  size: 75, 173
+  orig: 85, 173
+  offset: 10, 0
+  index: -1
+阎罗-haed
+  rotate: false
+  xy: 291, 10
+  size: 62, 67
+  orig: 62, 67
+  offset: 0, 0
+  index: -1
+阎罗-武器
+  rotate: true
+  xy: 177, 3
+  size: 74, 112
+  orig: 77, 115
+  offset: 2, 2
+  index: -1

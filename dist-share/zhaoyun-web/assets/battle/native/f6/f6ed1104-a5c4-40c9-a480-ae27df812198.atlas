@@ -1,0 +1,27 @@
+
+qiongqi.png
+size: 250, 121
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+穷奇
+  rotate: true
+  xy: 2, 2
+  size: 117, 154
+  orig: 117, 154
+  offset: 0, 0
+  index: -1
+穷奇-weiba
+  rotate: false
+  xy: 158, 16
+  size: 90, 43
+  orig: 90, 43
+  offset: 0, 0
+  index: -1
+穷奇-武器
+  rotate: true
+  xy: 158, 61
+  size: 58, 81
+  orig: 60, 83
+  offset: 1, 1
+  index: -1

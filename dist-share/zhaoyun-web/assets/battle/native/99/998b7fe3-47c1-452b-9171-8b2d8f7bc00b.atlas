@@ -1,0 +1,20 @@
+
+xiezijing.png
+size: 207, 178
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+蝎子精
+  rotate: true
+  xy: 2, 2
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1
+蝎子精-武器
+  rotate: true
+  xy: 2, 137
+  size: 39, 203
+  orig: 41, 206
+  offset: 1, 1
+  index: -1

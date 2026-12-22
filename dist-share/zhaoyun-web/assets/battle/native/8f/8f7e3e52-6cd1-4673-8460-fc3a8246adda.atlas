@@ -1,0 +1,20 @@
+
+yecha.png
+size: 165, 170
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+夜叉
+  rotate: true
+  xy: 2, 2
+  size: 96, 161
+  orig: 96, 161
+  offset: 0, 0
+  index: -1
+武器-夜叉
+  rotate: true
+  xy: 2, 100
+  size: 68, 129
+  orig: 71, 132
+  offset: 1, 2
+  index: -1

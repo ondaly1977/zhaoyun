@@ -572,8 +572,7 @@ export class LobbyPageController extends Component {
         if(!(i<=0||a<=0)){
             var r=-i/2+34,o=a/2-51;
             o-=this.placeNodeLeftTop(this.safeGetChildByName(this.node,"PauseButton"),r,o)+36;
-            var s=this.placeNodeLeftTop(this.ensureAvatarEntry(),r,o);
-            s>0&&(o-=s+16),o-=this.placeNodeLeftTop(null!=(t=this.staminaRoot)?t:this.safeGetChildByName(this.node,"StaminaRoot"),r,o)+16,this.placeNodeLeftTop(this.safeGetChildByName(this.node,"CoinRoot"),r,o)
+            this.destroyAvatarEntry(),o-=this.placeNodeLeftTop(null!=(t=this.staminaRoot)?t:this.safeGetChildByName(this.node,"StaminaRoot"),r,o)+16,this.placeNodeLeftTop(this.safeGetChildByName(this.node,"CoinRoot"),r,o)
         }
     }
     placeNodeLeftTop(t,e,n) {
