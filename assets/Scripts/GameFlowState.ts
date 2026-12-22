@@ -36,6 +36,7 @@ const g = createEmptyBattleLoadoutSnapshot;
 const v = BATTLE_TEST_CHAPTER_ID;
 const C = HUAGUOSHAN_DEFENSE_CHAPTER_ID;
 const R = EIGHTY_ONE_TRIAL_MAX_ORDER;
+const WAVE_SCALE_MAX = 81;
 const m = EIGHTY_ONE_TRIAL_CHAPTER_ID;
 const P = BATTLE_TEST_TRIAL_ID;
 const D = HUAGUOSHAN_DEFENSE_UNLOCK_TRIAL_ORDER;
@@ -117,11 +118,11 @@ export class GameFlowState {
         var i,r,a;
         if(t.chapterId===v)return this.createTestBattleRunConfig(t.seed);
         if(t.chapterId===C)return this.createHuaguoshanDefenseRunConfig(t.seed,t.loadoutSnapshot);
-        var o,l=this.normalizeTrialOrder(null!=(i=null!=(r=t.trialOrder)?r:t.difficulty)?i:n.getCurrentTrialOrder(R)),s=this.normalizeCycle(null!=(a=t.currentCycle)?a:n.getCurrentCycle()),c=this.normalizeWaveScale(t.difficulty,l);
+        var o,l=this.normalizeTrialOrder(null!=(i=null!=(r=t.trialOrder)?r:t.difficulty)?i:n.getCurrentTrialOrder(R)),s=this.normalizeCycle(null!=(a=t.currentCycle)?a:n.getCurrentCycle()),c=l;
         if(t.chapterId!==m)return e({
 
         },t,{
-            difficulty:c,trialOrder:l,currentCycle:s,trialId:null!=(o=t.trialId)?o:this.getTrialIdByOrder(l),startTotalWave:this.normalizeWaveScale(t.startTotalWave,l),waveCount:Math.max(1,this.normalizeWaveScale(t.waveCount,1)),totalWaves:Math.max(1,this.normalizeWaveScale(t.totalWaves,R)),mapId:t.mapId,dynamicAssist:this.normalizeDynamicAssist(t,l),remoteControl:!0===t.preserveMainlineProgress?void 0:u.normalizeRunSnapshot(t.remoteControl,l),directPlayCustomerAcquisitionNewUser:void 0,directPlayCustomerAcquisition:void 0,directPlaySandbox:void 0,directPlayOpeningHeroUnitIds:void 0,directPlayPreviewOnly:void 0,douyinCustomerAcquisitionNewUser:void 0
+            difficulty:c,trialOrder:l,currentCycle:s,trialId:null!=(o=t.trialId)?o:this.getTrialIdByOrder(l),startTotalWave:this.normalizeWaveScale(t.startTotalWave,l),waveCount:Math.max(1,this.normalizeWaveScale(t.waveCount,1)),totalWaves:Math.max(1,this.normalizeWaveScale(t.totalWaves,WAVE_SCALE_MAX)),mapId:t.mapId,dynamicAssist:this.normalizeDynamicAssist(t,l),remoteControl:!0===t.preserveMainlineProgress?void 0:u.normalizeRunSnapshot(t.remoteControl,l),directPlayCustomerAcquisitionNewUser:void 0,directPlayCustomerAcquisition:void 0,directPlaySandbox:void 0,directPlayOpeningHeroUnitIds:void 0,directPlayPreviewOnly:void 0,douyinCustomerAcquisitionNewUser:void 0
         });
         var d=this.getWaveCountForTrial(l);
         return e({
@@ -206,7 +207,7 @@ export class GameFlowState {
         return t<=1?4:t<=5?6:t<=10?8:t<=20?10:t<=35?12:t<=50?14:t<=65?16:t<=75?18:20
     }
     static normalizeWaveScale(t,e) {
-        return void 0===e&&(e=1),Math.max(1,Math.min(R,Math.floor(Number(t)||e)))
+        return void 0===e&&(e=1),Math.max(1,Math.min(WAVE_SCALE_MAX,Math.floor(Number(t)||e)))
     }
     static normalizeTrialOrder(t) {
         return Math.max(1,Math.min(R,Math.floor(Number(t)||1)))

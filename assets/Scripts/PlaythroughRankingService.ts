@@ -25,7 +25,7 @@ const h = getPlaythroughTitleName;
 var d = "global";
 var f = "广东";
 var p = ["北京","上海","广东","浙江","四川","湖北","山东","福建","河南","江苏"];
-var m = ["初入空门","小有名气","声名渐起","略有小成","名震一方"];
+var m = ["初入妖岭","小有名气","声名渐起","略有小成","名震一方"];
 
 export class PlaythroughRankingService {
     [key: string]: any;
@@ -92,7 +92,7 @@ export class PlaythroughRankingService {
         }));
         return{
             topEntries:n,selfEntry:{
-                rank:n.length+1,playerName:"测试自己",provinceName:f,titleName:"初入空门",avatarUrl:"",cycle:1,trialOrder:1,score:this.getScore(1,1),isSelf:!0
+                rank:n.length+1,playerName:"测试自己",provinceName:f,titleName:"初入妖岭",avatarUrl:"",cycle:1,trialOrder:1,score:this.getScore(1,1),isSelf:!0
             },boardType:e,period:this.getCurrentPeriod(),updatedAt:Date.now(),source:"local",syncFailed:!1
         }
     }

@@ -2,7 +2,7 @@
   {
     "id": "blade_lv1",
     "type": "blade",
-    "name": "木棍",
+    "name": "如意金箍棒",
     "level": 1,
     "hp": 10,
     "mergeTo": "blade_lv2",
@@ -31,7 +31,7 @@
   {
     "id": "blade_lv2",
     "type": "blade",
-    "name": "木棍",
+    "name": "如意金箍棒",
     "level": 2,
     "hp": 14,
     "mergeTo": "blade_lv3",
@@ -60,7 +60,7 @@
   {
     "id": "blade_lv3",
     "type": "blade",
-    "name": "木棍",
+    "name": "如意金箍棒",
     "level": 3,
     "hp": 19,
     "mergeTo": "blade_lv4",
@@ -89,7 +89,7 @@
   {
     "id": "blade_lv4",
     "type": "blade",
-    "name": "木棍",
+    "name": "如意金箍棒",
     "level": 4,
     "hp": 25,
     "mergeTo": "blade_lv5",
@@ -118,7 +118,7 @@
   {
     "id": "blade_lv5",
     "type": "blade",
-    "name": "木棍",
+    "name": "如意金箍棒",
     "level": 5,
     "hp": 32,
     "mergeTo": null,
@@ -147,7 +147,7 @@
   {
     "id": "blade_lv6",
     "type": "blade",
-    "name": "木棍",
+    "name": "如意金箍棒",
     "level": 6,
     "hp": 46,
     "mergeTo": null,
@@ -163,7 +163,7 @@
     "pierceCount": 0,
     "critChance": 0.16,
     "critMultiplier": 1.9,
-    "notes": "6级木棍，历史保留配置，当前未开放合成入口。",
+    "notes": "6级如意金箍棒，历史保留配置，当前未开放合成入口。",
     "moveSpeedPercent": 100,
     "skillIds": [],
     "tags": [
@@ -176,7 +176,7 @@
   {
     "id": "spear_lv1",
     "type": "spear",
-    "name": "长枪",
+    "name": "降妖宝杖",
     "level": 1,
     "hp": 9,
     "mergeTo": "spear_lv2",
@@ -205,7 +205,7 @@
   {
     "id": "spear_lv2",
     "type": "spear",
-    "name": "长枪",
+    "name": "降妖宝杖",
     "level": 2,
     "hp": 13,
     "mergeTo": "spear_lv3",
@@ -234,7 +234,7 @@
   {
     "id": "spear_lv3",
     "type": "spear",
-    "name": "长枪",
+    "name": "降妖宝杖",
     "level": 3,
     "hp": 17,
     "mergeTo": "spear_lv4",
@@ -263,7 +263,7 @@
   {
     "id": "spear_lv4",
     "type": "spear",
-    "name": "长枪",
+    "name": "降妖宝杖",
     "level": 4,
     "hp": 22,
     "mergeTo": "spear_lv5",
@@ -292,7 +292,7 @@
   {
     "id": "spear_lv5",
     "type": "spear",
-    "name": "长枪",
+    "name": "降妖宝杖",
     "level": 5,
     "hp": 28,
     "mergeTo": null,
@@ -321,7 +321,7 @@
   {
     "id": "spear_lv6",
     "type": "spear",
-    "name": "长枪",
+    "name": "降妖宝杖",
     "level": 6,
     "hp": 40,
     "mergeTo": null,
@@ -337,7 +337,7 @@
     "pierceCount": 2,
     "critChance": 0.16,
     "critMultiplier": 1.9,
-    "notes": "6级长枪，历史保留配置，当前未开放合成入口。",
+    "notes": "6级降妖宝杖，历史保留配置，当前未开放合成入口。",
     "moveSpeedPercent": 100,
     "skillIds": [],
     "tags": [
@@ -350,7 +350,7 @@
   {
     "id": "bow_lv1",
     "type": "bow",
-    "name": "角弓",
+    "name": "紧箍咒",
     "level": 1,
     "hp": 7,
     "mergeTo": "bow_lv2",
@@ -382,7 +382,7 @@
   {
     "id": "bow_lv2",
     "type": "bow",
-    "name": "角弓",
+    "name": "紧箍咒",
     "level": 2,
     "hp": 10,
     "mergeTo": "bow_lv3",
@@ -414,7 +414,7 @@
   {
     "id": "bow_lv3",
     "type": "bow",
-    "name": "角弓",
+    "name": "紧箍咒",
     "level": 3,
     "hp": 14,
     "mergeTo": "bow_lv4",
@@ -446,7 +446,7 @@
   {
     "id": "bow_lv4",
     "type": "bow",
-    "name": "角弓",
+    "name": "紧箍咒",
     "level": 4,
     "hp": 18,
     "mergeTo": "bow_lv5",
@@ -478,7 +478,7 @@
   {
     "id": "bow_lv5",
     "type": "bow",
-    "name": "角弓",
+    "name": "紧箍咒",
     "level": 5,
     "hp": 24,
     "mergeTo": null,
@@ -510,7 +510,7 @@
   {
     "id": "bow_lv6",
     "type": "bow",
-    "name": "角弓",
+    "name": "紧箍咒",
     "level": 6,
     "hp": 36,
     "mergeTo": null,
@@ -529,7 +529,7 @@
     "rangeDamageBonusPerCell": 0.18,
     "rangeDamageMinBonusDistance": 2.5,
     "rangeDamageMinBonus": 1,
-    "notes": "6级角弓，历史保留配置，当前未开放合成入口。",
+    "notes": "6级紧箍咒，历史保留配置，当前未开放合成入口。",
     "moveSpeedPercent": 100,
     "skillIds": [
       "unit_bow_burn"
@@ -545,7 +545,7 @@
   {
     "id": "hammer_lv1",
     "type": "hammer",
-    "name": "铁锤",
+    "name": "九齿钉耙",
     "level": 1,
     "hp": 12,
     "mergeTo": "hammer_lv2",
@@ -577,7 +577,7 @@
   {
     "id": "hammer_lv2",
     "type": "hammer",
-    "name": "铁锤",
+    "name": "九齿钉耙",
     "level": 2,
     "hp": 17,
     "mergeTo": "hammer_lv3",
@@ -609,7 +609,7 @@
   {
     "id": "hammer_lv3",
     "type": "hammer",
-    "name": "铁锤",
+    "name": "九齿钉耙",
     "level": 3,
     "hp": 23,
     "mergeTo": "hammer_lv4",
@@ -641,7 +641,7 @@
   {
     "id": "hammer_lv4",
     "type": "hammer",
-    "name": "铁锤",
+    "name": "九齿钉耙",
     "level": 4,
     "hp": 30,
     "mergeTo": "hammer_lv5",
@@ -673,7 +673,7 @@
   {
     "id": "hammer_lv5",
     "type": "hammer",
-    "name": "铁锤",
+    "name": "九齿钉耙",
     "level": 5,
     "hp": 38,
     "mergeTo": null,
@@ -705,7 +705,7 @@
   {
     "id": "hammer_lv6",
     "type": "hammer",
-    "name": "铁锤",
+    "name": "九齿钉耙",
     "level": 6,
     "hp": 54,
     "mergeTo": null,
@@ -721,7 +721,7 @@
     "pierceCount": 0,
     "critChance": 0.14,
     "critMultiplier": 1.9,
-    "notes": "6级铁锤，历史保留配置，当前未开放合成入口。",
+    "notes": "6级九齿钉耙，历史保留配置，当前未开放合成入口。",
     "moveSpeedPercent": 80,
     "skillIds": [
       "unit_hammer_stun"

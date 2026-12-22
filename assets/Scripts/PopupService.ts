@@ -16,7 +16,7 @@ import { ExpiredShopItemRetentionPopupController } from './ExpiredShopItemRetent
 import { HuaguoshanDefenseIntroPopupController } from './HuaguoshanDefenseIntroPopupController';
 import { AvatarSelectionPopupController } from './AvatarSelectionPopupController';
 import { getNodeChildCount, getNodeChildren } from './NodeChildren';
-import { isMoneyTreeEnabled } from './ReleaseFeatureFlags';
+import { isMoneyTreeEnabled, isShopEnabled } from './ReleaseFeatureFlags';
 import { isEditorPrefabEditing } from './EditorRuntimeGuard';
 import { PopupMask } from './PopupMask';
 import { ResourceLoadCache } from './ResourceLoadCache';
@@ -59,11 +59,11 @@ export class PopupService {
         }
     }
     static openShopPopup(e,o) {
-        if(!L()){
+        if(!L()&&isShopEnabled()){
             var n=this.findPopupLayer(e);
             if(!n)return console.warn("[PopupService] PopupLayer not found. Using local preview root."),void this.openShopPopupInLayer(this.findPreviewRoot(e),o);
             this.openShopPopupInLayer(n,o)
-        }
+        }else null==o||null==o.onClose||o.onClose()
     }
     static openWeaponHallPopup(e,o) {
         if(!L()){

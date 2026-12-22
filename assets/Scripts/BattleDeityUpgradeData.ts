@@ -10,7 +10,7 @@ const a = BATTLE_DEITY_OPTIONS;
 
 var u = 20;
 var r = new Set(a.map((function(n){return n.id})));
-var i = {hu_fa_jin_tong:"铁锤兵",huo_de_xing_tong:"远程兵",jia_lan_hu_fa:"木棍兵",shou_bao_zun_zhe:"长枪兵"};
+var i = {hu_fa_jin_tong:"九齿钉耙",huo_de_xing_tong:"紧箍咒",jia_lan_hu_fa:"如意金箍棒",shou_bao_zun_zhe:"降妖宝杖"};
 
 function _(n){var e=Math.floor(Number(n)||1);return Math.max(1,Math.min(u,e))}
 function o(n,e){var t;switch(n){case"zeng_fu_tian_guan":return["胜利结算金币","+"+d(e)+"%"];case"lei_bu_tian_jun":return["雷击"+g(3,e)+"名小怪,冷却18秒","造成最大生命值的"+j(e)+"%伤害"];case"yao_chi_xian_ji":return["开战增加生命上限","+"+x(e)];case"si_ming_pan_guan":return["每15秒定身"+g(2,e)+"名小怪",z(p(e))+"秒"];case"zhan_yao_xian_jun":return["每15秒斩杀"+g(1,e)+"名敌人","生命低于"+m(e)+"%"];case"hu_jing_tian_jiang":return["全体敌人移动速度","-"+y(e)+"%"];case"hu_fa_jin_tong":case"huo_de_xing_tong":case"jia_lan_hu_fa":case"shou_bao_zun_zhe":return[(null!=(t=i[n])?t:"士兵")+"攻击力","+"+v(e)+"%"];default:return[]}}

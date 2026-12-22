@@ -3,6 +3,7 @@
 import { cclegacy } from 'cc';
 import { GameLocalStorage } from './GameLocalStorage';
 import { PlayerSaveService } from './PlayerSaveService';
+import { EIGHTY_ONE_TRIAL_MAX_ORDER } from './BattleModeConstants';
 
 const t = cclegacy;
 const r = GameLocalStorage;
@@ -23,7 +24,7 @@ export class DailyResetService {
             var e=r.getItem("cdyyg_daily_run_v1");
             if(e)try{
                 var t=JSON.parse(e),a=t&&"object"==typeof t&&Object.prototype.hasOwnProperty.call(t,"state")?t.state:t,n={
-                    currentTrialOrder:Math.max(1,Math.min(81,Math.floor(Number(null==a?void 0:a.currentTrialOrder)||1))),currentCycle:Math.max(1,Math.floor(Number(null==a?void 0:a.currentCycle)||1)),updatedAt:Date.now()
+                    currentTrialOrder:Math.max(1,Math.min(EIGHTY_ONE_TRIAL_MAX_ORDER,Math.floor(Number(null==a?void 0:a.currentTrialOrder)||1))),currentCycle:Math.max(1,Math.floor(Number(null==a?void 0:a.currentCycle)||1)),updatedAt:Date.now()
                 };
                 r.setItem("cdyyg_trial_checkpoint_v1",JSON.stringify(n))
             }catch(e){

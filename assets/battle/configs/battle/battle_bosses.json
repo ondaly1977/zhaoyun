@@ -2,19 +2,18 @@
   {
     "id": "boss_001",
     "bossOrder": 1,
-    "name": "金蝉心魔",
-    "weaponId": "weapon_magic_orange_01",
+    "name": "黑风怪",
+    "weaponId": "weapon_long_purple_10",
     "hpStageMul": 1,
     "hpPersonalMul": 1,
     "moveSpeedPercent": 45,
     "riceReward": 22,
-    "notes": "剧情试炼Boss：金蝉子轻慢佛法所生一念心魔。",
+    "notes": "原著妖怪Boss：黑风山黑熊精，趁乱盗走袈裟。",
     "trialOrder": 1,
     "charAssetIds": [
-      "084",
-      "100",
-      "101",
-      "092"
+      "096",
+      "154",
+      "036"
     ],
     "skillIds": [
       "boss_skill_silence"
@@ -23,19 +22,19 @@
   {
     "id": "boss_002",
     "bossOrder": 2,
-    "name": "刘洪爪牙",
-    "weaponId": "weapon_long_blue_01",
+    "name": "黄眉大王",
+    "weaponId": "weapon_heavy_orange_03",
     "hpStageMul": 1,
     "hpPersonalMul": 1,
     "moveSpeedPercent": 45,
     "riceReward": 24,
-    "notes": "凡人恶首Boss：刘洪余党追杀江流儿。",
+    "notes": "原著妖怪Boss：小雷音寺黄眉大王，假佛设难。",
     "trialOrder": 2,
     "charAssetIds": [
-      "099",
-      "046",
-      "102",
-      "103"
+      "095",
+      "062",
+      "022",
+      "059"
     ],
     "skillIds": [
       "boss_skill_weaken"

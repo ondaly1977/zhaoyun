@@ -48,7 +48,7 @@ import { PlaythroughRankingEntryController } from './PlaythroughRankingEntryCont
 import { showLobbyRedPointNotice, hideLobbyRedPointNotice } from './LobbyRedPointNotice';
 import { applySpriteFrameFullCanvas, applySpriteFrameAspectFit } from './SpriteFrameFit';
 import { HuaguoshanDefenseEntryController } from './HuaguoshanDefenseEntryController';
-import { isAvatarSystemEnabled, isForceLobbyOnStartupEnabled, isLobbyExtraEntriesEnabled, isMoneyTreeEnabled } from './ReleaseFeatureFlags';
+import { isAvatarSystemEnabled, isForceLobbyOnStartupEnabled, isLobbyExtraEntriesEnabled, isMoneyTreeEnabled, isShopEnabled } from './ReleaseFeatureFlags';
 import { CreatorProgressService, isCreatorModeEnabled, CREATOR_MAX_CYCLE } from './CreatorProgressService';
 const { ccclass, property } = _decorator;
 
@@ -294,7 +294,7 @@ export class LobbyPageController extends Component {
             },unschedule:function(t){
                 return e.unschedule(t)
             }
-        }),this.masterTalkMotionState=null,this.masterShadowBreathState=null,this.masterShadowOpacity=null,this.chaserShadowSpriteFrame=null,this.masterMotionTime=0,this.masterBreathTime=0,this.testBattleButton=null,this.testTrialButtonRoot=null,this.avatarEntryNode=null,this.avatarIconSprite=null,this.avatarIconFramePath="",this.hiddenResetTapCount=0,this.hiddenResetFirstTapAt=0,this.staminaInsufficientTipNode=null,this.staminaInsufficientTipSerial=0,this.staminaCostTipNode=null,this.staminaCostTipSerial=0,this.douyinCustomerAcquisitionFastStartDisposer=null,this.staminaChangeHandler=function(){
+        }),this.masterTalkMotionState=null,this.masterShadowBreathState=null,this.masterShadowOpacity=null,this.chaserShadowSpriteFrame=null,this.masterMotionTime=0,this.masterBreathTime=0,this.testBattleButton=null,this.testTrialButtonRoot=null,this.testStaminaButton=null,this.avatarEntryNode=null,this.avatarIconSprite=null,this.avatarIconFramePath="",this.hiddenResetTapCount=0,this.hiddenResetFirstTapAt=0,this.staminaInsufficientTipNode=null,this.staminaInsufficientTipSerial=0,this.staminaCostTipNode=null,this.staminaCostTipSerial=0,this.douyinCustomerAcquisitionFastStartDisposer=null,this.staminaChangeHandler=function(){
             return e.refresh()
         },this.dailyRunChangeHandler=function(){
             return e.refresh()
@@ -371,7 +371,7 @@ export class LobbyPageController extends Component {
                         t.next=54;
                         break
                     }return t.abrupt("return");
-                    case 54:this.refresh(),this.isCreatorMode()||ht.storeFeedDataIfSubscribed("lobby_enter"),V.consumeOpenShopAfterBattleResult()?this.scheduleOnce((function(){
+                    case 54:this.refresh(),this.isCreatorMode()||ht.storeFeedDataIfSubscribed("lobby_enter"),e=V.consumeOpenShopAfterBattleResult(),!isShopEnabled()||!e?this.scheduleDouyinCustomerAcquisitionAutoStart():this.scheduleOnce((function(){
                         !n.isDestroyed&&n.node.isValid&&lt.openShopPopup(n.node,{
                             source:"after_battle",onClose:function(){
                                 return n.refresh()
@@ -379,7 +379,7 @@ export class LobbyPageController extends Component {
                                 return n.showPendingExpiredItemRetentionPopup()
                             }
                         })
-                    }),.05):this.scheduleDouyinCustomerAcquisitionAutoStart();
+                    }),.05);
                     case 58:case"end":return t.stop()
                 }
             }),t,this)
@@ -590,11 +590,11 @@ export class LobbyPageController extends Component {
         var t;
         this.isDestroyed=!0,this.stopLobbyTweens(),this.masterFrames=[],this.backgroundLayers.forEach((function(t){
             t.segments.length=0,t.baseNode=null
-        })),this.destroyLobbyLandmarks(),this.destroyLobbyCranes(),this.chaserRoot=null,this.chaserNodes.length=0,this.chaserShadows.length=0,this.detachButtonListener(this.startButton,this.onStartGame),this.detachButtonListener(null!=(t=this.staminaRoot)?t:this.safeGetChildByName(this.node,"StaminaRoot"),this.onStaminaTap),this.detachButtonListener(this.findStaminaAddButton(),this.onStaminaTap),this.detachButtonListener(this.safeGetChildByName(this.node,"ShopButton"),this.onShopTap),this.detachButtonListener(this.safeGetChildByName(this.node,rn),this.onDeityAtlasTap),this.detachButtonListener(this.safeGetChildByName(this.node,sn),this.onBagTap),this.detachButtonListener(this.safeGetChildByName(this.node,"WheelButton"),this.onWheelTap),this.detachButtonListener(this.avatarEntryNode,this.onAvatarTap),this.hideShopOfferNotice(),this.hideWheelRedPoint(this.safeGetChildByName(this.node,tn)),this.hideDeityUpgradeNotice(),this.hideBagNewWeaponNotice(),this.hideAnnouncementNotice(this.safeGetChildByName(this.node,Ye)),this.detachButtonListener(this.safeGetChildByName(this.node,Ye),this.onAnnouncementTap),this.detachButtonListener(this.testBattleButton,this.onTestBattleButtonTap),this.removeTestTrialButtons(),gt.off(rt,this.staminaChangeHandler),gt.off(q,this.dailyRunChangeHandler),gt.off(W,this.cloudSaveRestoredHandler),gt.off(O,this.coinChangeHandler),gt.off(z,this.coin2ChangeHandler),gt.off(X,this.deityLevelsChangedHandler),gt.off(et,this.weaponInventoryChangeHandler),gt.off($,this.avatarSystemChangedHandler),this.unschedule(this.staminaRecoveryRefreshHandler),Ct(this.safeGetChildByName(this.node,"PauseButton"),c.EventType.TOUCH_END,this.onSettingsTap,this),v.off(S.EventType.TOUCH_END,this.onHiddenResetTouchEnd,this),this.disposeDouyinCustomerAcquisitionFastStartWatcher(),this.destroyStaminaInsufficientTip(),this.destroyStaminaCostTip(),this.titleRoute.destroy(),this.playthroughHudView.dispose(),this.destroyAvatarEntry(),this.unregisterHeroWeaponActionTestEntry()
+        })),this.destroyLobbyLandmarks(),this.destroyLobbyCranes(),this.chaserRoot=null,this.chaserNodes.length=0,this.chaserShadows.length=0,this.detachButtonListener(this.startButton,this.onStartGame),this.detachButtonListener(null!=(t=this.staminaRoot)?t:this.safeGetChildByName(this.node,"StaminaRoot"),this.onStaminaTap),this.detachButtonListener(this.findStaminaAddButton(),this.onStaminaTap),this.detachButtonListener(this.safeGetChildByName(this.node,"ShopButton"),this.onShopTap),this.detachButtonListener(this.safeGetChildByName(this.node,rn),this.onDeityAtlasTap),this.detachButtonListener(this.safeGetChildByName(this.node,sn),this.onBagTap),this.detachButtonListener(this.safeGetChildByName(this.node,"WheelButton"),this.onWheelTap),this.detachButtonListener(this.avatarEntryNode,this.onAvatarTap),this.hideShopOfferNotice(),this.hideWheelRedPoint(this.safeGetChildByName(this.node,tn)),this.hideDeityUpgradeNotice(),this.hideBagNewWeaponNotice(),this.hideAnnouncementNotice(this.safeGetChildByName(this.node,Ye)),this.detachButtonListener(this.safeGetChildByName(this.node,Ye),this.onAnnouncementTap),this.detachButtonListener(this.testBattleButton,this.onTestBattleButtonTap),this.detachButtonListener(this.testStaminaButton,this.onTestStaminaTap),this.removeTestTrialButtons(),gt.off(rt,this.staminaChangeHandler),gt.off(q,this.dailyRunChangeHandler),gt.off(W,this.cloudSaveRestoredHandler),gt.off(O,this.coinChangeHandler),gt.off(z,this.coin2ChangeHandler),gt.off(X,this.deityLevelsChangedHandler),gt.off(et,this.weaponInventoryChangeHandler),gt.off($,this.avatarSystemChangedHandler),this.unschedule(this.staminaRecoveryRefreshHandler),Ct(this.safeGetChildByName(this.node,"PauseButton"),c.EventType.TOUCH_END,this.onSettingsTap,this),v.off(S.EventType.TOUCH_END,this.onHiddenResetTouchEnd,this),this.disposeDouyinCustomerAcquisitionFastStartWatcher(),this.destroyStaminaInsufficientTip(),this.destroyStaminaCostTip(),this.titleRoute.destroy(),this.playthroughHudView.dispose(),this.destroyAvatarEntry(),this.unregisterHeroWeaponActionTestEntry()
     }
     configureHeroWeaponActionTestEntry() {
-        if(!this.isDevelopmentToolsEnabled())return this.removeTestTrialButtons(),this.removeTestBattleButton(),void this.unregisterHeroWeaponActionTestEntry();
-        this.createTestBattleButton(),this.createTestTrialButtons(),this.registerHeroWeaponActionTestEntry()
+        if(!this.isDevelopmentToolsEnabled())return this.removeTestTrialButtons(),this.removeTestBattleButton(),this.removeTestStaminaButton(),void this.unregisterHeroWeaponActionTestEntry();
+        this.createTestBattleButton(),this.createTestTrialButtons(),this.createTestStaminaButton(),this.registerHeroWeaponActionTestEntry()
     }
     registerHeroWeaponActionTestEntry() {
         var t=this;
@@ -684,6 +684,35 @@ export class LobbyPageController extends Component {
         var t=this.node.getChildByName(hn);
         null!=t&&t.isValid?(this.detachButtonListener(t,this.onTestBattleButtonTap),t.active=!1,t.removeFromParent(),t.destroy(),this.testBattleButton=null):this.testBattleButton=null
     }
+    createTestStaminaButton() {
+        var t=this.node.getChildByName("StaminaTestButton"),ev=null!=T&&null!=T.EventType&&null!=T.EventType.CLICK?T.EventType.CLICK:"click";
+        if(null!=t&&t.isValid)this.testStaminaButton=t,t.active=!0,this.layoutTestTrialButtons(),this.detachButtonListener(t,this.onTestStaminaTap),t.on(ev,this.onTestStaminaTap,this);
+        else{
+            t=new c("StaminaTestButton"),t.layer=this.node.layer;
+            var e=t.addComponent(f);
+            e.setContentSize(150,54),e.setAnchorPoint(.5,.5);
+            var n=t.addComponent(L);
+            n.fillColor=new h(40,36,44,220),n.roundRect(-75,-27,150,54,12),n.fill(),n.strokeColor=new h(179,231,196,230),n.lineWidth=2,n.roundRect(-74,-26,148,52,11),n.stroke();
+            var i=new c("Label");
+            i.layer=this.node.layer,i.addComponent(f).setContentSize(132,54);
+            var a=i.addComponent(d);
+            a.string="加体力 +20",a.fontSize=22,a.lineHeight=28,a.color=new h(232,255,236,255),a.horizontalAlign=d.HorizontalAlign.CENTER,a.verticalAlign=d.VerticalAlign.CENTER,a.overflow=d.Overflow.SHRINK,t.addChild(i);
+            var r=t.addComponent(T);
+            r.transition=T.Transition.SCALE,r.zoomScale=.94;
+            t.on(ev,this.onTestStaminaTap,this),this.node.addChild(t),t.setSiblingIndex(this.node.children.length-1),this.testStaminaButton=t,this.layoutTestTrialButtons()
+        }
+    }
+    removeTestStaminaButton() {
+        var t,e=null!=(t=this.testStaminaButton)&&t.isValid?this.testStaminaButton:this.node.getChildByName("StaminaTestButton");
+        this.testStaminaButton=null,null!=e&&e.isValid&&(this.detachButtonListener(e,this.onTestStaminaTap),e.removeFromParent(),e.destroy())
+    }
+    onTestStaminaTap() {
+        if(this.isDevelopmentToolsEnabled()&&!this.isDestroyed){
+            bt.playClickSfx();
+            var t=at.getCurrent(),e=at.add(20);
+            this.refresh(),console.info("[LobbyPageController] 测试加体力："+t+" -> "+e)
+        }
+    }
     removeTestTrialButtons() {
         var t,e=null!=(t=this.testTrialButtonRoot)&&t.isValid?this.testTrialButtonRoot:this.node.getChildByName(pn);
         this.testTrialButtonRoot=null,null!=e&&e.isValid&&(e.removeFromParent(),e.destroy())
@@ -700,7 +729,7 @@ export class LobbyPageController extends Component {
         var t,e=this.testTrialButtonRoot;
         if(null!=e&&e.isValid){
             var n=this.getTestBattleButtonPosition(),i=n.x-75-10-75,a=e.getComponent(f);
-            null==a||a.setContentSize(yn,fn),null==a||a.setAnchorPoint(.5,.5),e.setPosition(i,n.y,n.z),null==(t=e.getChildByName(mn))||t.setPosition(0,0,0)
+            null==a||a.setContentSize(yn,fn),null==a||a.setAnchorPoint(.5,.5),e.setPosition(i,n.y,n.z),null==(t=e.getChildByName(mn))||t.setPosition(0,0,0),this.testStaminaButton&&this.testStaminaButton.isValid&&this.testStaminaButton.setPosition(i-160,n.y,n.z)
         }
     }
     onTestBattleButtonTap() {
@@ -1697,6 +1726,7 @@ export class LobbyPageController extends Component {
         return t.apply(this,arguments)
     }
     onShopTap() {
+        if(!isShopEnabled())return;
         var t=this;
         bt.playClickSfx(),ft.trackVisitFunction(ft.FUNCTIONS.SHOP),lt.openShopPopup(this.node,{
             source:"lobby",onClose:function(){

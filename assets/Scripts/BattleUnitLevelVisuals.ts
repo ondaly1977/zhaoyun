@@ -7,7 +7,7 @@ const i = extendsHelper;
 const e = cclegacy;
 
 var a = "_lv5";
-var _ = {blade:{sourceWidth:40,sourceHeight:86},spear:{sourceWidth:25,sourceHeight:86},bow:{sourceWidth:88,sourceHeight:44},hammer:{sourceWidth:60,sourceHeight:100}};
+var _ = {blade:{sourceWidth:36,sourceHeight:82},spear:{sourceWidth:42,sourceHeight:84},bow:{sourceWidth:92,sourceHeight:52},hammer:{sourceWidth:51,sourceHeight:84}};
 var t = {blade:"units_knife",spear:"units_spear",bow:"units_bow",hammer:"units_hammer"};
 var u = i({},{blade:"units_knife_6",spear:"units_spear_6",bow:"units_bow_6",hammer:"units_hammer_6"},{wu:"tian_wukong_wu2",kong:"tian_wukong_kong2",di_bajie_ba:"di_bajie_ba2",di_bajie_jie:"di_bajie_jie2",di_lijing_jing:"di_lijing_jing2",di_lijing_li:"di_lijing_li2",di_shaseng_seng:"di_shaseng_seng2",di_shaseng_sha:"di_shaseng_sha2",di_weizheng_wei:"di_weizheng_wei2",di_weizheng_zheng:"di_weizheng_zheng2",tian_change_chang:"tian_change_chang2",tian_change_e:"tian_change_e2",tian_nezha_ne:"tian_nezha_ne2",tian_nezha_zha:"tian_nezha_zha2",tian_yangjian_jian:"tian_yangjian_jian2",tian_yangjian_yang:"tian_yangjian_yang2",youming_mamian_ma:"youming_mamian_ma2",youming_mamian_mian:"youming_mamian_mian2",youming_mengpo_meng:"youming_mengpo_meng2",youming_mengpo_po:"youming_mengpo_po2",youming_niutou_niu:"youming_niutou_niu2",youming_niutou_tou:"youming_niutou_tou2",youming_yanwang_wang:"youming_yanwang_wang2",youming_yanwang_yan:"youming_yanwang_yan2"});
 

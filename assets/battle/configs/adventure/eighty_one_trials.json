@@ -2,12 +2,12 @@
   {
     "id": "trial_001",
     "order": 1,
-    "title": "金蝉遭贬",
-    "subtitle": "灵山一念",
+    "title": "翠岭逢妖",
+    "subtitle": "雨过山青",
     "chapter": "origin",
     "playType": "story",
     "recommendedPower": 0,
-    "synopsis": "金蝉子轻慢佛法，被贬凡尘，取经因果由此开启。",
+    "synopsis": "青崖翠岭忽起妖风，取经人初试降妖之锋。",
     "reward": {
       "coin": 20
     },
@@ -19,13 +19,13 @@
   {
     "id": "trial_002",
     "order": 2,
-    "title": "出胎几杀",
-    "subtitle": "江流初劫",
+    "title": "古寺伏魔",
+    "subtitle": "夜钟惊梦",
     "chapter": "origin",
     "playType": "story",
     "recommendedPower": 0,
     "unlockTrialId": "trial_001",
-    "synopsis": "陈光蕊遇害，江流儿出世便卷入血仇与追杀。",
+    "synopsis": "荒山古寺夜钟骤响，群妖盘踞，且看师徒如何破局。",
     "reward": {
       "coin": 20
     },

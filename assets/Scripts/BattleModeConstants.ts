@@ -10,7 +10,8 @@ var e = 5;
 
 export const EIGHTY_ONE_TRIAL_CHAPTER_ID = "eighty_one_trials";
 
-export const EIGHTY_ONE_TRIAL_MAX_ORDER = 81;
+// 当前版本主线只开放前两关
+export const EIGHTY_ONE_TRIAL_MAX_ORDER = 2;
 
 export const HUAGUOSHAN_DEFENSE_CHAPTER_ID = "huaguoshan_defense";
 

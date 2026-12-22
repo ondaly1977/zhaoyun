@@ -5,6 +5,7 @@ import { DailyResetService } from './DailyResetService';
 import { GlobalEventBus } from './EventBus';
 import { PlayerRecordService } from './PlayerRecordService';
 import { PlayerSaveService } from './PlayerSaveService';
+import { EIGHTY_ONE_TRIAL_MAX_ORDER } from './BattleModeConstants';
 
 const r = cclegacy;
 const t = DailyResetService;
@@ -14,7 +15,7 @@ const n = PlayerSaveService;
 
 var h = "cdyyg_daily_run_v1";
 var l = "cdyyg_trial_checkpoint_v1";
-var c = 81;
+var c = EIGHTY_ONE_TRIAL_MAX_ORDER;
 var u = "daily-run:changed";
 
 function d(){var e=T();return{currentTrialOrder:e.currentTrialOrder,currentCycle:e.currentCycle,highestReachedThisWeek:e.currentTrialOrder,highestCycleReachedThisWeek:e.currentCycle,clearedTrialIds:[],runCount:0,lastBattleStartedAt:0,lastBattleClearedAt:0}}

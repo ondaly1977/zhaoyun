@@ -36,7 +36,7 @@ var R = 24*.7*.8;
 var O = new i(0,0,0,255);
 var S = new i(62,58,54,255);
 var M = new i(231,118,36,255);
-var F = [{name:"身世与启程",startOrder:1,endOrder:7},{name:"师徒齐聚",startOrder:8,endOrder:15},{name:"五庄白骨",startOrder:16,endOrder:23},{name:"红孩车迟",startOrder:24,endOrder:30},{name:"女国火焰",startOrder:31,endOrder:39},{name:"西路群妖",startOrder:40,endOrder:47},{name:"盘丝狮驼",startOrder:48,endOrder:55},{name:"西域终途",startOrder:56,endOrder:63},{name:"天竺灵山",startOrder:64,endOrder:72},{name:"取经归真",startOrder:73,endOrder:81}];
+var F = [{name:"山野降妖",startOrder:1,endOrder:2}];
 var N = ["一","二","三","四","五","六","七","八","九","十"];
 var x = Math.max.apply(Math,F.map((function(e){return e.endOrder-e.startOrder+1})));
 

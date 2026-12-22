@@ -7,13 +7,13 @@ const t = cclegacy;
 const r = GameLocalStorage;
 
 var n = "cdyyg_title_level_v1";
-var u = ["初入空门","开坛讲经","三藏法师","西天法使","护教伽蓝","伏魔金身","国师菩萨","灵山世尊"];
+var u = ["初入妖岭","开坛讲经","三藏法师","西天法使","护教伽蓝","伏魔金身","国师菩萨","灵山世尊"];
 var a = ["长安道","华清池","五庄观","小雷音寺","女儿国","火焰山","凌云渡","灵山"];
 var l = [0,5,10,20,35,50,70,81];
 
 function i(e){r.setItem(n,""+Math.max(0,Math.min(u.length-1,Math.floor(e))))}
 
-export const TITLE_NAMES = ["初入空门","开坛讲经","三藏法师","西天法使","护教伽蓝","伏魔金身","国师菩萨","灵山世尊"];
+export const TITLE_NAMES = ["初入妖岭","开坛讲经","三藏法师","西天法使","护教伽蓝","伏魔金身","国师菩萨","灵山世尊"];
 
 export const TITLE_STAGE_LOCATIONS = ["长安道","华清池","五庄观","小雷音寺","女儿国","火焰山","凌云渡","灵山"];
 

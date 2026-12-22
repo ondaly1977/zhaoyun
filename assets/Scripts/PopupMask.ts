@@ -19,13 +19,26 @@ const u = Graphics;
 const c = getNodeChildren;
 const g = safeOff;
 
-var C;
 var v = i.ccclass;
 var f = "ScreenDim";
 var m = "ScreenDimFill";
 var S = "ScreenDimGraphics";
 var w = new a(22,22,23,240);
-var y = v("PopupMaskResizeWatcher")(C=function(t){function n(){for(var e,n=arguments.length,o=new Array(n),i=0;i<n;i++)o[i]=arguments[i];return(e=t.call.apply(t,[this].concat(o))||this).lastWidth=0,e.lastHeight=0,e}return e(n,t),n.prototype.update=function(){var t=PopupMask.getSize(this.node);Math.abs(t.width-this.lastWidth)<.5&&Math.abs(t.height-this.lastHeight)<.5||(this.lastWidth=t.width,this.lastHeight=t.height,PopupMask.drawWithSize(this.node,t.width,t.height))},n}(r))||C;
+@v("PopupMaskResizeWatcher")
+class PopupMaskResizeWatcher extends r {
+    constructor() {
+        super();
+        this.lastWidth=0;
+        this.lastHeight=0;
+    }
+    update() {
+        var t=PopupMask.getSize(this.node);
+        if(Math.abs(t.width-this.lastWidth)<.5&&Math.abs(t.height-this.lastHeight)<.5)return;
+        this.lastWidth=t.width,this.lastHeight=t.height,PopupMask.drawWithSize(this.node,t.width,t.height)
+    }
+}
+
+var y = PopupMaskResizeWatcher;
 
 export class PopupMask {
     [key: string]: any;

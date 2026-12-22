@@ -214,7 +214,8 @@ export class StaminaPopupController extends Component {
         if(e)return _;
         if(t)return"领取处理中";
         var o=r>0?"下点体力 "+this.formatRemainingTime(r):"体力恢复中";
-        return a?"video_limit"===i.reason&&"share_limit"===n.reason?o+"，广告"+this.formatRemainingTime(i.remainingResetMs)+"后重置，分享"+this.formatRemainingTime(n.remainingResetMs)+"后重置":"video_limit"===i.reason?o+"，广告"+this.formatRemainingTime(i.remainingResetMs)+"后重置":"share_limit"===n.reason?o+"，分享"+this.formatRemainingTime(n.remainingResetMs)+"后重置":o+"，广告"+i.videoClaimsInWindow+"/"+i.videoLimit+"，分享"+n.shareClaimsInWindow+"/"+n.shareLimit:"video_limit"===i.reason?o+"，广告"+this.formatRemainingTime(i.remainingResetMs)+"后重置":o+"，广告"+i.videoClaimsInWindow+"/"+i.videoLimit
+        if(!a)return o;
+        return"share_limit"===n.reason?o+"，分享"+this.formatRemainingTime(n.remainingResetMs)+"后重置":o+"，分享"+n.shareClaimsInWindow+"/"+n.shareLimit
     }
     formatRemainingTime(e) {
         var t=Math.max(0,Math.ceil(e/1e3)),i=Math.floor(t/3600),n=Math.floor(t%3600/60),a=t%60;

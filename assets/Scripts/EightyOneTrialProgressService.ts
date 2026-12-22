@@ -4,6 +4,7 @@ import { createForOfIteratorHelperLoose, extendsHelper } from './babelHelpers';
 import { cclegacy } from 'cc';
 import { DailyRunService } from './DailyRunService';
 import { PlayerRecordService } from './PlayerRecordService';
+import { EIGHTY_ONE_TRIAL_MAX_ORDER } from './BattleModeConstants';
 
 const e = createForOfIteratorHelperLoose;
 const t = extendsHelper;
@@ -15,7 +16,7 @@ export class EightyOneTrialProgressService {
     [key: string]: any;
     static [key: string]: any;
     static getCurrentTrialOrder(r) {
-        return void 0===r&&(r=81),l.getCurrentTrialOrder(r)
+        return void 0===r&&(r=EIGHTY_ONE_TRIAL_MAX_ORDER),l.getCurrentTrialOrder(r)
     }
     static getTrialIdByOrder(r) {
         return"trial_"+String(Math.max(1,Math.floor(r))).padStart(3,"0")
