@@ -1,0 +1,7 @@
+[
+  {
+    "__type__": "cc.TextAsset",
+    "_name": "README",
+    "text": "# Resources Directory Rules\n\nDo not place assets directly in this directory.\n\nUse these folders:\n\n- `configs/`: JSON configuration.\n- `prefabs/`: Cocos prefabs.\n- `textures/`: images and sprite textures.\n- `audio/`: BGM and SFX.\n- `effects/`: effect prefabs and particle resources.\n\nBefore adding a new folder, update `project-files/docs/development/项目目录与资源规范.md`.\n"
+  }
+]

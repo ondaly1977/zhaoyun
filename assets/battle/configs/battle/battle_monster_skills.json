@@ -1,0 +1,117 @@
+[
+  {
+    "id": "skill_shield_on_spawn_8",
+    "name": "出生护盾",
+    "trigger": "onSpawn",
+    "effect": "shield",
+    "notes": "出生时获得固定护盾值。",
+    "params": {
+      "shield": 8,
+      "duration": 999
+    }
+  },
+  {
+    "id": "skill_split_on_death_2",
+    "name": "死亡分裂",
+    "trigger": "onDeath",
+    "effect": "spawnMonster",
+    "notes": "死亡时在当前位置生成小怪。",
+    "params": {
+      "monsterId": "monster_wolf_01",
+      "count": 2
+    }
+  },
+  {
+    "id": "skill_enrage_hp_50",
+    "name": "半血狂暴",
+    "trigger": "onHpBelow",
+    "effect": "modifyStats",
+    "notes": "血量低于阈值后触发一次。",
+    "params": {
+      "hpPercent": 50,
+      "moveSpeedMul": 1.5,
+      "attackMul": 1.2
+    }
+  },
+  {
+    "id": "boss_skill_silence",
+    "name": "沉默",
+    "trigger": "onInterval",
+    "effect": "silenceHero",
+    "notes": "Boss技能：目标英雄一段时间内无法释放英雄技能，只能普攻。具体持续和冷却由Boss等级表控制。",
+    "params": {
+      "initialDelaySeconds": 3
+    }
+  },
+  {
+    "id": "boss_skill_weaken",
+    "name": "虚弱",
+    "trigger": "onInterval",
+    "effect": "weakenHero",
+    "notes": "Boss技能：目标英雄攻击力降低。具体比例、持续和冷却由Boss等级表控制。",
+    "params": {
+      "initialDelaySeconds": 6
+    }
+  },
+  {
+    "id": "boss_skill_self_heal",
+    "name": "回血",
+    "trigger": "onInterval",
+    "effect": "healSelfPercent",
+    "notes": "Boss技能：按最大生命值百分比回复自身，整场有总回复上限。",
+    "params": {
+      "initialDelaySeconds": 8
+    }
+  },
+  {
+    "id": "boss_skill_shield",
+    "name": "护盾",
+    "trigger": "onInterval",
+    "effect": "shield",
+    "notes": "Boss技能：获得一段固定护盾吸收伤害，整场有护盾总量上限。",
+    "params": {
+      "initialDelaySeconds": 5
+    }
+  },
+  {
+    "id": "boss_skill_summon",
+    "name": "召唤",
+    "trigger": "onInterval",
+    "effect": "spawnMonster",
+    "notes": "Boss技能：从怪物入口补充小怪，数量和血量由Boss等级表控制。",
+    "params": {
+      "initialDelaySeconds": 9,
+      "monsterId": "monster_wolf_01"
+    }
+  },
+  {
+    "id": "boss_skill_cleanse",
+    "name": "净化",
+    "trigger": "onInterval",
+    "effect": "cleanseSelf",
+    "notes": "Boss技能：清除自身眩晕和持续伤害状态。",
+    "params": {
+      "initialDelaySeconds": 7
+    }
+  },
+  {
+    "id": "boss_skill_suppress",
+    "name": "威压",
+    "trigger": "onInterval",
+    "effect": "suppressHero",
+    "notes": "Boss技能：短时间压制一个核心英雄，期间无法普攻和释放英雄技能。",
+    "params": {
+      "initialDelaySeconds": 4
+    }
+  },
+  {
+    "id": "boss_skill_enrage",
+    "name": "狂暴",
+    "trigger": "onHpBelow",
+    "effect": "modifyStats",
+    "notes": "Boss技能：半血以下触发一次，提高移动速度并缩短后续Boss技能冷却。",
+    "params": {
+      "hpPercent": 50
+    }
+  }
+]

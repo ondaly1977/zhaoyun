@@ -1,0 +1,754 @@
+[
+  {
+    "recipeId": "recipe_wukong",
+    "heroUnitId": "hero_wukong",
+    "heroName": "悟空",
+    "direction": "left_to_right",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 100,
+    "notes": "悟必须在左，空必须在右。",
+    "charIds": [
+      "wu",
+      "kong"
+    ],
+    "charText": [
+      "悟",
+      "空"
+    ],
+    "skillIds": [
+      "skill_wukong_001"
+    ],
+    "allowedWeaponTags": [
+      "stick",
+      "blade",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_bajie",
+    "heroUnitId": "hero_di_bajie",
+    "heroName": "八戒",
+    "direction": "left_to_right",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 80,
+    "notes": "八、戒必须按左右顺序相邻。",
+    "charIds": [
+      "di_bajie_ba",
+      "di_bajie_jie"
+    ],
+    "charText": [
+      "八",
+      "戒"
+    ],
+    "skillIds": [
+      "skill_bajie_001"
+    ],
+    "allowedWeaponTags": [
+      "rake",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_lijing",
+    "heroUnitId": "hero_di_lijing",
+    "heroName": "李靖",
+    "direction": "left_to_right",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "李、靖必须按左右顺序相邻。",
+    "charIds": [
+      "di_lijing_li",
+      "di_lijing_jing"
+    ],
+    "charText": [
+      "李",
+      "靖"
+    ],
+    "skillIds": [
+      "skill_lijing_001"
+    ],
+    "allowedWeaponTags": [
+      "bow",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_shaseng",
+    "heroUnitId": "hero_di_shaseng",
+    "heroName": "沙僧",
+    "direction": "left_to_right",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 80,
+    "notes": "沙、僧必须按左右顺序相邻。",
+    "charIds": [
+      "di_shaseng_sha",
+      "di_shaseng_seng"
+    ],
+    "charText": [
+      "沙",
+      "僧"
+    ],
+    "skillIds": [
+      "skill_shaseng_001"
+    ],
+    "allowedWeaponTags": [
+      "staff",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_weizheng",
+    "heroUnitId": "hero_di_weizheng",
+    "heroName": "魏征",
+    "direction": "left_to_right",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 80,
+    "notes": "魏、征必须按左右顺序相邻。",
+    "charIds": [
+      "di_weizheng_wei",
+      "di_weizheng_zheng"
+    ],
+    "charText": [
+      "魏",
+      "征"
+    ],
+    "skillIds": [
+      "skill_weizheng_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_tian_change",
+    "heroUnitId": "hero_tian_change",
+    "heroName": "嫦娥",
+    "direction": "left_to_right",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "嫦、娥必须按左右顺序相邻。",
+    "charIds": [
+      "tian_change_chang",
+      "tian_change_e"
+    ],
+    "charText": [
+      "嫦",
+      "娥"
+    ],
+    "skillIds": [
+      "skill_change_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_tian_nezha",
+    "heroUnitId": "hero_tian_nezha",
+    "heroName": "哪吒",
+    "direction": "left_to_right",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "哪、吒必须按左右顺序相邻。",
+    "charIds": [
+      "tian_nezha_ne",
+      "tian_nezha_zha"
+    ],
+    "charText": [
+      "哪",
+      "吒"
+    ],
+    "skillIds": [
+      "skill_nezha_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_tian_yangjian",
+    "heroUnitId": "hero_tian_yangjian",
+    "heroName": "杨戬",
+    "direction": "left_to_right",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "杨、戬必须按左右顺序相邻。",
+    "charIds": [
+      "tian_yangjian_yang",
+      "tian_yangjian_jian"
+    ],
+    "charText": [
+      "杨",
+      "戬"
+    ],
+    "skillIds": [
+      "skill_yangjian_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_mamian",
+    "heroUnitId": "hero_youming_mamian",
+    "heroName": "马面",
+    "direction": "left_to_right",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "马、面必须按左右顺序相邻。",
+    "charIds": [
+      "youming_mamian_ma",
+      "youming_mamian_mian"
+    ],
+    "charText": [
+      "马",
+      "面"
+    ],
+    "skillIds": [
+      "skill_mamian_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_mengpo",
+    "heroUnitId": "hero_youming_mengpo",
+    "heroName": "孟婆",
+    "direction": "left_to_right",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "孟、婆必须按左右顺序相邻。",
+    "charIds": [
+      "youming_mengpo_meng",
+      "youming_mengpo_po"
+    ],
+    "charText": [
+      "孟",
+      "婆"
+    ],
+    "skillIds": [
+      "skill_mengpo_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_niutou",
+    "heroUnitId": "hero_youming_niutou",
+    "heroName": "牛头",
+    "direction": "left_to_right",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "牛、头必须按左右顺序相邻。",
+    "charIds": [
+      "youming_niutou_niu",
+      "youming_niutou_tou"
+    ],
+    "charText": [
+      "牛",
+      "头"
+    ],
+    "skillIds": [
+      "skill_niutou_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_geng_niuma",
+    "heroUnitId": "hero_niuma",
+    "heroName": "牛马",
+    "direction": "left_to_right",
+    "quality": "purple",
+    "frame": "tile_geng",
+    "priority": 120,
+    "notes": "牛、马按左右顺序相邻时组成文字梗英雄牛马。",
+    "charIds": [
+      "youming_niutou_niu",
+      "youming_mamian_ma"
+    ],
+    "charText": [
+      "牛",
+      "马"
+    ],
+    "skillIds": [
+      "skill_niuma_001"
+    ],
+    "allowedWeaponTags": [
+      "niuma_weapon",
+      "geng_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_geng_wangpo",
+    "heroUnitId": "hero_wangpo",
+    "heroName": "王婆",
+    "direction": "left_to_right",
+    "quality": "purple",
+    "frame": "tile_geng",
+    "priority": 121,
+    "notes": "王、婆按左右顺序相邻时组成文字梗英雄王婆。",
+    "charIds": [
+      "youming_yanwang_wang",
+      "youming_mengpo_po"
+    ],
+    "charText": [
+      "王",
+      "婆"
+    ],
+    "skillIds": [
+      "skill_wangpo_001"
+    ],
+    "allowedWeaponTags": [
+      "wangpo_weapon",
+      "geng_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_yanwang",
+    "heroUnitId": "hero_youming_yanwang",
+    "heroName": "阎王",
+    "direction": "left_to_right",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "阎、王必须按左右顺序相邻。",
+    "charIds": [
+      "youming_yanwang_yan",
+      "youming_yanwang_wang"
+    ],
+    "charText": [
+      "阎",
+      "王"
+    ],
+    "skillIds": [
+      "skill_yanwang_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_wukong_vertical",
+    "heroUnitId": "hero_wukong",
+    "heroName": "悟空",
+    "direction": "top_to_bottom",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 100,
+    "notes": "悟、空必须按从上到下顺序相邻。",
+    "charIds": [
+      "wu",
+      "kong"
+    ],
+    "charText": [
+      "悟",
+      "空"
+    ],
+    "skillIds": [
+      "skill_wukong_001"
+    ],
+    "allowedWeaponTags": [
+      "stick",
+      "blade",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_bajie_vertical",
+    "heroUnitId": "hero_di_bajie",
+    "heroName": "八戒",
+    "direction": "top_to_bottom",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 80,
+    "notes": "八、戒必须按从上到下顺序相邻。",
+    "charIds": [
+      "di_bajie_ba",
+      "di_bajie_jie"
+    ],
+    "charText": [
+      "八",
+      "戒"
+    ],
+    "skillIds": [
+      "skill_bajie_001"
+    ],
+    "allowedWeaponTags": [
+      "rake",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_lijing_vertical",
+    "heroUnitId": "hero_di_lijing",
+    "heroName": "李靖",
+    "direction": "top_to_bottom",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "李、靖必须按从上到下顺序相邻。",
+    "charIds": [
+      "di_lijing_li",
+      "di_lijing_jing"
+    ],
+    "charText": [
+      "李",
+      "靖"
+    ],
+    "skillIds": [
+      "skill_lijing_001"
+    ],
+    "allowedWeaponTags": [
+      "bow",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_shaseng_vertical",
+    "heroUnitId": "hero_di_shaseng",
+    "heroName": "沙僧",
+    "direction": "top_to_bottom",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 80,
+    "notes": "沙、僧必须按从上到下顺序相邻。",
+    "charIds": [
+      "di_shaseng_sha",
+      "di_shaseng_seng"
+    ],
+    "charText": [
+      "沙",
+      "僧"
+    ],
+    "skillIds": [
+      "skill_shaseng_001"
+    ],
+    "allowedWeaponTags": [
+      "staff",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_di_weizheng_vertical",
+    "heroUnitId": "hero_di_weizheng",
+    "heroName": "魏征",
+    "direction": "top_to_bottom",
+    "quality": "blue",
+    "frame": "tile_blue",
+    "priority": 80,
+    "notes": "魏、征必须按从上到下顺序相邻。",
+    "charIds": [
+      "di_weizheng_wei",
+      "di_weizheng_zheng"
+    ],
+    "charText": [
+      "魏",
+      "征"
+    ],
+    "skillIds": [
+      "skill_weizheng_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_tian_change_vertical",
+    "heroUnitId": "hero_tian_change",
+    "heroName": "嫦娥",
+    "direction": "top_to_bottom",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "嫦、娥必须按从上到下顺序相邻。",
+    "charIds": [
+      "tian_change_chang",
+      "tian_change_e"
+    ],
+    "charText": [
+      "嫦",
+      "娥"
+    ],
+    "skillIds": [
+      "skill_change_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_tian_nezha_vertical",
+    "heroUnitId": "hero_tian_nezha",
+    "heroName": "哪吒",
+    "direction": "top_to_bottom",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "哪、吒必须按从上到下顺序相邻。",
+    "charIds": [
+      "tian_nezha_ne",
+      "tian_nezha_zha"
+    ],
+    "charText": [
+      "哪",
+      "吒"
+    ],
+    "skillIds": [
+      "skill_nezha_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_tian_yangjian_vertical",
+    "heroUnitId": "hero_tian_yangjian",
+    "heroName": "杨戬",
+    "direction": "top_to_bottom",
+    "quality": "orange",
+    "frame": "tile_yellow",
+    "priority": 80,
+    "notes": "杨、戬必须按从上到下顺序相邻。",
+    "charIds": [
+      "tian_yangjian_yang",
+      "tian_yangjian_jian"
+    ],
+    "charText": [
+      "杨",
+      "戬"
+    ],
+    "skillIds": [
+      "skill_yangjian_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_mamian_vertical",
+    "heroUnitId": "hero_youming_mamian",
+    "heroName": "马面",
+    "direction": "top_to_bottom",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "马、面必须按从上到下顺序相邻。",
+    "charIds": [
+      "youming_mamian_ma",
+      "youming_mamian_mian"
+    ],
+    "charText": [
+      "马",
+      "面"
+    ],
+    "skillIds": [
+      "skill_mamian_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_mengpo_vertical",
+    "heroUnitId": "hero_youming_mengpo",
+    "heroName": "孟婆",
+    "direction": "top_to_bottom",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "孟、婆必须按从上到下顺序相邻。",
+    "charIds": [
+      "youming_mengpo_meng",
+      "youming_mengpo_po"
+    ],
+    "charText": [
+      "孟",
+      "婆"
+    ],
+    "skillIds": [
+      "skill_mengpo_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_niutou_vertical",
+    "heroUnitId": "hero_youming_niutou",
+    "heroName": "牛头",
+    "direction": "top_to_bottom",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "牛、头必须按从上到下顺序相邻。",
+    "charIds": [
+      "youming_niutou_niu",
+      "youming_niutou_tou"
+    ],
+    "charText": [
+      "牛",
+      "头"
+    ],
+    "skillIds": [
+      "skill_niutou_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_geng_niuma_vertical",
+    "heroUnitId": "hero_niuma",
+    "heroName": "牛马",
+    "direction": "top_to_bottom",
+    "quality": "purple",
+    "frame": "tile_geng",
+    "priority": 120,
+    "notes": "牛、马按从上到下顺序相邻时组成文字梗英雄牛马。",
+    "charIds": [
+      "youming_niutou_niu",
+      "youming_mamian_ma"
+    ],
+    "charText": [
+      "牛",
+      "马"
+    ],
+    "skillIds": [
+      "skill_niuma_001"
+    ],
+    "allowedWeaponTags": [
+      "niuma_weapon",
+      "geng_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_geng_wangpo_vertical",
+    "heroUnitId": "hero_wangpo",
+    "heroName": "王婆",
+    "direction": "top_to_bottom",
+    "quality": "purple",
+    "frame": "tile_geng",
+    "priority": 121,
+    "notes": "王、婆按从上到下顺序相邻时组成文字梗英雄王婆。",
+    "charIds": [
+      "youming_yanwang_wang",
+      "youming_mengpo_po"
+    ],
+    "charText": [
+      "王",
+      "婆"
+    ],
+    "skillIds": [
+      "skill_wangpo_001"
+    ],
+    "allowedWeaponTags": [
+      "wangpo_weapon",
+      "geng_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_youming_yanwang_vertical",
+    "heroUnitId": "hero_youming_yanwang",
+    "heroName": "阎王",
+    "direction": "top_to_bottom",
+    "quality": "purple",
+    "frame": "tile_purple",
+    "priority": 80,
+    "notes": "阎、王必须按从上到下顺序相邻。",
+    "charIds": [
+      "youming_yanwang_yan",
+      "youming_yanwang_wang"
+    ],
+    "charText": [
+      "阎",
+      "王"
+    ],
+    "skillIds": [
+      "skill_yanwang_001"
+    ],
+    "allowedWeaponTags": [
+      "spear",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_hgs_tangseng",
+    "heroUnitId": "hero_hgs_tangseng",
+    "heroName": "唐僧",
+    "direction": "left_to_right",
+    "quality": "blue",
+    "frame": "tile_gold",
+    "priority": 122,
+    "notes": "花果山专属：唐僧在左，木鱼在右时组成唐僧。",
+    "charIds": [
+      "hgs_tangseng_1",
+      "hgs_tangseng_2"
+    ],
+    "charText": [
+      "唐",
+      "鱼"
+    ],
+    "skillIds": [
+      "skill_tangseng_001"
+    ],
+    "allowedWeaponTags": [
+      "magic",
+      "xiyou_weapon"
+    ]
+  },
+  {
+    "recipeId": "recipe_hgs_tangseng_vertical",
+    "heroUnitId": "hero_hgs_tangseng",
+    "heroName": "唐僧",
+    "direction": "top_to_bottom",
+    "quality": "blue",
+    "frame": "tile_gold",
+    "priority": 122,
+    "notes": "花果山专属：唐僧在上，木鱼在下时组成唐僧。",
+    "charIds": [
+      "hgs_tangseng_1",
+      "hgs_tangseng_2"
+    ],
+    "charText": [
+      "唐",
+      "鱼"
+    ],
+    "skillIds": [
+      "skill_tangseng_001"
+    ],
+    "allowedWeaponTags": [
+      "magic",
+      "xiyou_weapon"
+    ]
+  }
+]

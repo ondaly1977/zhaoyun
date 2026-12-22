@@ -1,0 +1,29 @@
+{
+  "id": "default_dynamic_waves",
+  "waveIntervalSeconds": 2,
+  "tiers": {
+    "normal": {
+      "label": "怪",
+      "hpMultiplier": 1,
+      "moveSpeedPercent": 100,
+      "spawnIntervalMs": 1800,
+      "baseCount": 4
+    },
+    "captain": {
+      "label": "精",
+      "hpMultiplier": 3,
+      "moveSpeedPercent": 70,
+      "spawnIntervalMs": 1800,
+      "baseCount": 2,
+      "everyNthWave": 5
+    },
+    "leader": {
+      "label": "妖",
+      "hpMultiplier": 10,
+      "moveSpeedPercent": 50,
+      "spawnIntervalMs": 1800,
+      "baseCount": 1,
+      "everyNthWave": 10
+    }
+  }
+}

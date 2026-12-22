@@ -1,0 +1,7 @@
+// @ts-nocheck
+// 逆向生成自 chunks:///_virtual/BattleEvents.ts（System.register 反编译，局部变量名已混淆）
+import { cclegacy } from 'cc';
+
+const t = cclegacy;
+
+export const BattleEvents = {BattleStarted:"BattleStarted",WaveChanged:"WaveChanged",RiceChanged:"RiceChanged",UnitSummoned:"UnitSummoned",UnitMoved:"UnitMoved",UnitsMoved:"UnitsMoved",UnitMerged:"UnitMerged",UnitAttack:"UnitAttack",UnitHit:"UnitHit",UnitBurningApplied:"UnitBurningApplied",UnitRemoved:"UnitRemoved",UnitKilled:"UnitKilled",HeroComposeLevelChanged:"HeroComposeLevelChanged",CellUnlocked:"CellUnlocked",CoreDamaged:"CoreDamaged",BattleWin:"BattleWin",BattleLose:"BattleLose",WeaponDropped:"WeaponDropped",WeaponSkillTriggered:"WeaponSkillTriggered",FactionSynergyTriggered:"FactionSynergyTriggered",HeroHammerShockwave:"HeroHammerShockwave",BattleItemTriggered:"BattleItemTriggered",BossStatusBubble:"BossStatusBubble",BossSkillCast:"BossSkillCast",BossCellCoverCastStarted:"BossCellCoverCastStarted",BossCellCoverCastEnded:"BossCellCoverCastEnded",CoveredPlayerCellsChanged:"CoveredPlayerCellsChanged",HyakkiYagyoWarning:"HyakkiYagyoWarning",HyakkiYagyoCancelled:"HyakkiYagyoCancelled",HyakkiYagyoGhostsStarted:"HyakkiYagyoGhostsStarted",HyakkiYagyoGhostsCleared:"HyakkiYagyoGhostsCleared",MonsterSpawnWarning:"MonsterSpawnWarning",MonsterSpawnJumpStarted:"MonsterSpawnJumpStarted",BattleRuntimePerformanceSnapshot:"BattleRuntimePerformanceSnapshot"};

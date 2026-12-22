@@ -1,0 +1,16 @@
+{
+  "pages": {
+    "battle": "prefabs/ui/pages/BattlePage",
+    "lobby": "prefabs/ui/pages/LobbyPage",
+    "match": "prefabs/ui/pages/MatchPage",
+    "result": "prefabs/ui/pages/ResultPage"
+  },
+  "popups": {
+    "pause": "prefabs/ui/popups/PausePopup",
+    "settings": "prefabs/ui/popups/SettingsPopup",
+    "stamina": "prefabs/ui/popups/StaminaPopup"
+  },
+  "items": {
+    "boardCell": "prefabs/ui/items/BoardCellItem"
+  }
+}

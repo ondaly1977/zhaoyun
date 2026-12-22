@@ -1,0 +1,1877 @@
+[
+  {
+    "id": "boss_001",
+    "bossOrder": 1,
+    "name": "金蝉心魔",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 22,
+    "notes": "剧情试炼Boss：金蝉子轻慢佛法所生一念心魔。",
+    "trialOrder": 1,
+    "charAssetIds": [
+      "084",
+      "100",
+      "101",
+      "092"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_002",
+    "bossOrder": 2,
+    "name": "刘洪爪牙",
+    "weaponId": "weapon_long_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 24,
+    "notes": "凡人恶首Boss：刘洪余党追杀江流儿。",
+    "trialOrder": 2,
+    "charAssetIds": [
+      "099",
+      "046",
+      "102",
+      "103"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_003",
+    "bossOrder": 3,
+    "name": "江流水魇",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 26,
+    "notes": "灾厄化身Boss：满月抛江时的江潮水魇。",
+    "trialOrder": 3,
+    "charAssetIds": [
+      "104",
+      "105",
+      "106",
+      "107"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_004",
+    "bossOrder": 4,
+    "name": "刘洪",
+    "weaponId": "weapon_long_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 28,
+    "notes": "原著人物Boss：江州旧案恶首。",
+    "trialOrder": 4,
+    "charAssetIds": [
+      "099",
+      "046"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_005",
+    "bossOrder": 5,
+    "name": "寅将军",
+    "weaponId": "weapon_heavy_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 30,
+    "notes": "原著妖怪Boss：双叉岭虎妖。",
+    "trialOrder": 5,
+    "charAssetIds": [
+      "029",
+      "031",
+      "012"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_006",
+    "bossOrder": 6,
+    "name": "熊山君",
+    "weaponId": "weapon_heavy_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 32,
+    "notes": "原著妖怪Boss：双叉岭熊怪。",
+    "trialOrder": 6,
+    "charAssetIds": [
+      "049",
+      "034",
+      "017"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_007",
+    "bossOrder": 7,
+    "name": "特处士",
+    "weaponId": "weapon_long_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 34,
+    "notes": "原著妖怪Boss：双叉岭野牛精。",
+    "trialOrder": 7,
+    "charAssetIds": [
+      "051",
+      "021",
+      "020"
+    ],
+    "skillIds": [
+      "boss_skill_cleanse"
+    ]
+  },
+  {
+    "id": "boss_008",
+    "bossOrder": 8,
+    "name": "五行山神将",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 36,
+    "notes": "剧情试炼Boss：两界山揭帖前的护山神将。",
+    "trialOrder": 8,
+    "charAssetIds": [
+      "108",
+      "109",
+      "034",
+      "110",
+      "031"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_009",
+    "bossOrder": 9,
+    "name": "小白龙",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 38,
+    "notes": "原著人物Boss：鹰愁涧白龙。",
+    "trialOrder": 9,
+    "charAssetIds": [
+      "032",
+      "060",
+      "098"
+    ],
+    "skillIds": [
+      "boss_skill_weaken",
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_010",
+    "bossOrder": 10,
+    "name": "金池长老",
+    "weaponId": "weapon_magic_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 40,
+    "notes": "原著人物Boss：观音院贪念。",
+    "trialOrder": 10,
+    "charAssetIds": [
+      "084",
+      "044",
+      "087",
+      "070"
+    ],
+    "skillIds": [
+      "boss_skill_silence",
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_011",
+    "bossOrder": 11,
+    "name": "黑熊精",
+    "weaponId": "weapon_heavy_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 42,
+    "notes": "原著妖怪Boss：黑风山熊罴怪。",
+    "trialOrder": 11,
+    "charAssetIds": [
+      "096",
+      "049",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_suppress",
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_012",
+    "bossOrder": 12,
+    "name": "猪刚鬣",
+    "weaponId": "bj_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 44,
+    "notes": "原著人物Boss：云栈洞猪妖。",
+    "trialOrder": 12,
+    "charAssetIds": [
+      "056",
+      "014",
+      "091"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_013",
+    "bossOrder": 13,
+    "name": "黄风怪",
+    "weaponId": "weapon_magic_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 46,
+    "notes": "原著妖怪Boss：黄风岭鼠怪。",
+    "trialOrder": 13,
+    "charAssetIds": [
+      "095",
+      "89",
+      "036"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_014",
+    "bossOrder": 14,
+    "name": "沙悟净",
+    "weaponId": "ss_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 48,
+    "notes": "原著人物Boss：流沙河卷帘大将。",
+    "trialOrder": 14,
+    "charAssetIds": [
+      "045",
+      "037",
+      "013"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_015",
+    "bossOrder": 15,
+    "name": "黎山老母化身",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 50,
+    "notes": "仙佛试炼Boss：四圣试禅心主试化身。",
+    "trialOrder": 15,
+    "charAssetIds": [
+      "111",
+      "034",
+      "070",
+      "112",
+      "113",
+      "114"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_016",
+    "bossOrder": 16,
+    "name": "人参果树灵",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 52,
+    "notes": "剧情试炼Boss：五庄观人参果树灵。",
+    "trialOrder": 16,
+    "charAssetIds": [
+      "004",
+      "115",
+      "116",
+      "117",
+      "048"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_017",
+    "bossOrder": 17,
+    "name": "镇元大仙",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 54,
+    "notes": "原著人物Boss：五庄观镇元大仙。",
+    "trialOrder": 17,
+    "charAssetIds": [
+      "086",
+      "007",
+      "022",
+      "005"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_018",
+    "bossOrder": 18,
+    "name": "白骨精",
+    "weaponId": "weapon_magic_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 56,
+    "notes": "原著妖怪Boss：白骨夫人三变。",
+    "trialOrder": 18,
+    "charAssetIds": [
+      "060",
+      "090",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_cleanse"
+    ]
+  },
+  {
+    "id": "boss_019",
+    "bossOrder": 19,
+    "name": "黄袍怪",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 58,
+    "notes": "原著妖怪Boss：奎木狼下界。",
+    "trialOrder": 19,
+    "charAssetIds": [
+      "095",
+      "079",
+      "036"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_020",
+    "bossOrder": 20,
+    "name": "百花羞怨影",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 60,
+    "notes": "剧情试炼Boss：宝象国蒙难的宫怨幻影。",
+    "trialOrder": 20,
+    "charAssetIds": [
+      "061",
+      "118",
+      "119",
+      "120",
+      "121"
+    ],
+    "skillIds": [
+      "boss_skill_weaken",
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_021",
+    "bossOrder": 21,
+    "name": "莲花洞小妖王",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 62,
+    "notes": "剧情Boss：平顶山莲花洞设伏先锋。",
+    "trialOrder": 21,
+    "charAssetIds": [
+      "122",
+      "118",
+      "123",
+      "032",
+      "124",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_silence",
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_022",
+    "bossOrder": 22,
+    "name": "金角大王",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 64,
+    "notes": "原著妖怪Boss：平顶山金角大王。",
+    "trialOrder": 22,
+    "charAssetIds": [
+      "084",
+      "080",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_suppress",
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_023",
+    "bossOrder": 23,
+    "name": "乌鸡国井龙王",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 66,
+    "notes": "原著相关Boss：井底真王旧案中的井龙王试炼。",
+    "trialOrder": 23,
+    "charAssetIds": [
+      "125",
+      "126",
+      "127",
+      "128",
+      "098",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_024",
+    "bossOrder": 24,
+    "name": "红孩儿",
+    "weaponId": "nz_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 68,
+    "notes": "原著妖怪Boss：圣婴大王。",
+    "trialOrder": 24,
+    "charAssetIds": [
+      "067",
+      "028",
+      "006"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_025",
+    "bossOrder": 25,
+    "name": "小鼍龙",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 70,
+    "notes": "原著妖怪Boss：黑水河鼍龙。",
+    "trialOrder": 25,
+    "charAssetIds": [
+      "032",
+      "097",
+      "098"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_026",
+    "bossOrder": 26,
+    "name": "虎力大仙",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 72,
+    "notes": "原著妖怪Boss：车迟国三仙之一。",
+    "trialOrder": 26,
+    "charAssetIds": [
+      "072",
+      "015",
+      "022",
+      "005"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_027",
+    "bossOrder": 27,
+    "name": "通天河冰魇",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 74,
+    "notes": "灾厄化身Boss：通天河冰封祭童之劫。",
+    "trialOrder": 27,
+    "charAssetIds": [
+      "129",
+      "130",
+      "131",
+      "132",
+      "107"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_028",
+    "bossOrder": 28,
+    "name": "灵感大王",
+    "weaponId": "weapon_magic_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 76,
+    "notes": "原著妖怪Boss：通天河金鱼精。",
+    "trialOrder": 28,
+    "charAssetIds": [
+      "048",
+      "039",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_029",
+    "bossOrder": 29,
+    "name": "金刚法灵",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 78,
+    "notes": "剧情试炼Boss：金兜山失兵的法宝器灵。",
+    "trialOrder": 29,
+    "charAssetIds": [
+      "084",
+      "014",
+      "153",
+      "048"
+    ],
+    "skillIds": [
+      "boss_skill_cleanse"
+    ]
+  },
+  {
+    "id": "boss_030",
+    "bossOrder": 30,
+    "name": "独角兕大王",
+    "weaponId": "weapon_heavy_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 80,
+    "notes": "原著妖怪Boss：太上老君青牛。",
+    "trialOrder": 30,
+    "charAssetIds": [
+      "052",
+      "080",
+      "009",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_031",
+    "bossOrder": 31,
+    "name": "女儿国国王幻情",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 82,
+    "notes": "剧情试炼Boss：女儿国情关幻象。",
+    "trialOrder": 31,
+    "charAssetIds": [
+      "133",
+      "006",
+      "127",
+      "127",
+      "059",
+      "134",
+      "135"
+    ],
+    "skillIds": [
+      "boss_skill_weaken",
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_032",
+    "bossOrder": 32,
+    "name": "如意真仙",
+    "weaponId": "weapon_magic_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 84,
+    "notes": "原著人物Boss：落胎泉守泉道人。",
+    "trialOrder": 32,
+    "charAssetIds": [
+      "026",
+      "038",
+      "063",
+      "005"
+    ],
+    "skillIds": [
+      "boss_skill_silence",
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_033",
+    "bossOrder": 33,
+    "name": "蝎子精",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 86,
+    "notes": "原著妖怪Boss：毒敌山琵琶洞。",
+    "trialOrder": 33,
+    "charAssetIds": [
+      "077",
+      "027",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_suppress",
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_034",
+    "bossOrder": 34,
+    "name": "六耳猕猴",
+    "weaponId": "wk_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 88,
+    "notes": "原著妖怪Boss：真假美猴王。",
+    "trialOrder": 34,
+    "charAssetIds": [
+      "011",
+      "071",
+      "055",
+      "057"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_035",
+    "bossOrder": 35,
+    "name": "火焰山火灵",
+    "weaponId": "nz_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 90,
+    "notes": "灾厄化身Boss：八百里火焰山火灵。",
+    "trialOrder": 35,
+    "charAssetIds": [
+      "136",
+      "137",
+      "034",
+      "136",
+      "048"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_036",
+    "bossOrder": 36,
+    "name": "铁扇公主",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 92,
+    "notes": "原著人物Boss：芭蕉洞罗刹女。",
+    "trialOrder": 36,
+    "charAssetIds": [
+      "138",
+      "040",
+      "010",
+      "002"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_037",
+    "bossOrder": 37,
+    "name": "芭蕉假扇灵",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 94,
+    "notes": "剧情试炼Boss：二借芭蕉扇的假扇火灵。",
+    "trialOrder": 37,
+    "charAssetIds": [
+      "139",
+      "140",
+      "141",
+      "040",
+      "048"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_038",
+    "bossOrder": 38,
+    "name": "牛魔王",
+    "weaponId": "weapon_heavy_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 96,
+    "notes": "原著妖怪Boss：积雷山大力牛魔王。",
+    "trialOrder": 38,
+    "charAssetIds": [
+      "050",
+      "092",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_039",
+    "bossOrder": 39,
+    "name": "牛魔王",
+    "weaponId": "weapon_heavy_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 98,
+    "notes": "原著妖怪Boss：积雷山决战强化。",
+    "trialOrder": 39,
+    "charAssetIds": [
+      "050",
+      "092",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_040",
+    "bossOrder": 40,
+    "name": "金光寺冤魂",
+    "weaponId": "weapon_magic_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 100,
+    "notes": "剧情试炼Boss：祭赛国金光寺蒙冤怨念。",
+    "trialOrder": 40,
+    "charAssetIds": [
+      "084",
+      "142",
+      "143",
+      "144",
+      "145"
+    ],
+    "skillIds": [
+      "boss_skill_cleanse"
+    ]
+  },
+  {
+    "id": "boss_041",
+    "bossOrder": 41,
+    "name": "九头虫",
+    "weaponId": "weapon_long_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 102,
+    "notes": "原著妖怪Boss：碧波潭九头虫。",
+    "trialOrder": 41,
+    "charAssetIds": [
+      "003",
+      "025",
+      "073"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_042",
+    "bossOrder": 42,
+    "name": "杏仙",
+    "weaponId": "weapon_magic_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 104,
+    "notes": "原著木仙Boss：荆棘岭木仙之一。",
+    "trialOrder": 42,
+    "charAssetIds": [
+      "043",
+      "005"
+    ],
+    "skillIds": [
+      "boss_skill_weaken",
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_043",
+    "bossOrder": 43,
+    "name": "黄眉大王",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 106,
+    "notes": "原著妖怪Boss：小雷音黄眉童子。",
+    "trialOrder": 43,
+    "charAssetIds": [
+      "095",
+      "062",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_silence",
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_044",
+    "bossOrder": 44,
+    "name": "黄眉大王",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 108,
+    "notes": "原著妖怪Boss：假佛金铙之主。",
+    "trialOrder": 44,
+    "charAssetIds": [
+      "095",
+      "062",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_suppress",
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_045",
+    "bossOrder": 45,
+    "name": "蟒蛇精",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 110,
+    "notes": "原著妖怪Boss：七绝山蟒蛇精。",
+    "trialOrder": 45,
+    "charAssetIds": [
+      "078",
+      "074",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_046",
+    "bossOrder": 46,
+    "name": "金圣宫怨影",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 112,
+    "notes": "剧情试炼Boss：朱紫国金圣宫旧恨。",
+    "trialOrder": 46,
+    "charAssetIds": [
+      "084",
+      "018",
+      "146",
+      "120",
+      "121"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_047",
+    "bossOrder": 47,
+    "name": "赛太岁",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 114,
+    "notes": "原著妖怪Boss：麒麟山赛太岁。",
+    "trialOrder": 47,
+    "charAssetIds": [
+      "082",
+      "023",
+      "035"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_048",
+    "bossOrder": 48,
+    "name": "七蜘蛛精",
+    "weaponId": "weapon_magic_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 116,
+    "notes": "原著妖怪Boss：盘丝洞七蜘蛛精。",
+    "trialOrder": 48,
+    "charAssetIds": [
+      "001",
+      "076",
+      "075",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_049",
+    "bossOrder": 49,
+    "name": "百眼魔君",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 118,
+    "notes": "原著妖怪Boss：黄花观蜈蚣精。",
+    "trialOrder": 49,
+    "charAssetIds": [
+      "061",
+      "065",
+      "092",
+      "017"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_050",
+    "bossOrder": 50,
+    "name": "狮驼岭妖国主",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 120,
+    "notes": "剧情Boss：狮驼岭八百里妖国合相。",
+    "trialOrder": 50,
+    "charAssetIds": [
+      "053",
+      "147",
+      "148",
+      "124",
+      "127",
+      "002"
+    ],
+    "skillIds": [
+      "boss_skill_silence",
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_051",
+    "bossOrder": 51,
+    "name": "青狮精",
+    "weaponId": "weapon_heavy_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 122,
+    "notes": "原著妖怪Boss：狮驼岭青狮。",
+    "trialOrder": 51,
+    "charAssetIds": [
+      "088",
+      "053",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_suppress",
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_052",
+    "bossOrder": 52,
+    "name": "白象精",
+    "weaponId": "weapon_heavy_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 124,
+    "notes": "原著妖怪Boss：狮驼岭白象。",
+    "trialOrder": 52,
+    "charAssetIds": [
+      "060",
+      "081",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_053",
+    "bossOrder": 53,
+    "name": "金翅大鹏",
+    "weaponId": "weapon_ranged_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 126,
+    "notes": "原著妖怪Boss：狮驼岭大鹏。",
+    "trialOrder": 53,
+    "charAssetIds": [
+      "084",
+      "069",
+      "022",
+      "093"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_054",
+    "bossOrder": 54,
+    "name": "比丘国狐妖",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 128,
+    "notes": "原著相关Boss：白鹿精义女狐妖。",
+    "trialOrder": 54,
+    "charAssetIds": [
+      "149",
+      "150",
+      "127",
+      "151",
+      "124"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_055",
+    "bossOrder": 55,
+    "name": "白鹿精",
+    "weaponId": "weapon_magic_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 130,
+    "notes": "原著妖怪Boss：比丘国国丈。",
+    "trialOrder": 55,
+    "charAssetIds": [
+      "060",
+      "094",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_056",
+    "bossOrder": 56,
+    "name": "灭法国国王",
+    "weaponId": "weapon_long_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 132,
+    "notes": "原著人物Boss：灭法国灭僧之王。",
+    "trialOrder": 56,
+    "charAssetIds": [
+      "152",
+      "153",
+      "127",
+      "127",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_057",
+    "bossOrder": 57,
+    "name": "南山大王",
+    "weaponId": "weapon_heavy_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 134,
+    "notes": "原著妖怪Boss：隐雾山豹子精。",
+    "trialOrder": 57,
+    "charAssetIds": [
+      "016",
+      "034",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_058",
+    "bossOrder": 58,
+    "name": "凤仙郡旱魃",
+    "weaponId": "nz_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 136,
+    "notes": "灾厄化身Boss：凤仙郡三年旱厄。",
+    "trialOrder": 58,
+    "charAssetIds": [
+      "154",
+      "005",
+      "155",
+      "156",
+      "157"
+    ],
+    "skillIds": [
+      "boss_skill_cleanse"
+    ]
+  },
+  {
+    "id": "boss_059",
+    "bossOrder": 59,
+    "name": "黄狮精",
+    "weaponId": "weapon_heavy_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 138,
+    "notes": "原著妖怪Boss：玉华州盗兵器的黄狮精。",
+    "trialOrder": 59,
+    "charAssetIds": [
+      "095",
+      "053",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_060",
+    "bossOrder": 60,
+    "name": "黄狮精",
+    "weaponId": "weapon_heavy_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 140,
+    "notes": "原著妖怪Boss：豹头山钉耙棍杖被盗。",
+    "trialOrder": 60,
+    "charAssetIds": [
+      "095",
+      "053",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_weaken",
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_061",
+    "bossOrder": 61,
+    "name": "九灵元圣",
+    "weaponId": "weapon_heavy_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 142,
+    "notes": "原著妖怪Boss：竹节山九头狮祖。",
+    "trialOrder": 61,
+    "charAssetIds": [
+      "003",
+      "048",
+      "007",
+      "018"
+    ],
+    "skillIds": [
+      "boss_skill_silence",
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_062",
+    "bossOrder": 62,
+    "name": "辟寒大王",
+    "weaponId": "weapon_heavy_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 144,
+    "notes": "原著妖怪Boss：金平府犀牛精之一。",
+    "trialOrder": 62,
+    "charAssetIds": [
+      "083",
+      "030",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_suppress",
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_063",
+    "bossOrder": 63,
+    "name": "辟暑大王",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 146,
+    "notes": "原著妖怪Boss：金平府犀牛精之一。",
+    "trialOrder": 63,
+    "charAssetIds": [
+      "083",
+      "041",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_064",
+    "bossOrder": 64,
+    "name": "辟尘大王",
+    "weaponId": "weapon_ranged_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 148,
+    "notes": "原著妖怪Boss：金平府犀牛精之一。",
+    "trialOrder": 64,
+    "charAssetIds": [
+      "083",
+      "033",
+      "022",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_065",
+    "bossOrder": 65,
+    "name": "玉兔精",
+    "weaponId": "ce_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 150,
+    "notes": "原著妖怪Boss：天竺国假公主。",
+    "trialOrder": 65,
+    "charAssetIds": [
+      "58",
+      "008",
+      "066"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_066",
+    "bossOrder": 66,
+    "name": "地涌夫人",
+    "weaponId": "weapon_magic_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 152,
+    "notes": "原著妖怪Boss：无底洞金鼻白毛老鼠精。",
+    "trialOrder": 66,
+    "charAssetIds": [
+      "019",
+      "047",
+      "024",
+      "004"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_067",
+    "bossOrder": 67,
+    "name": "寇家恶仆",
+    "weaponId": "weapon_long_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 154,
+    "notes": "原著相关Boss：寇员外家中生乱恶仆。",
+    "trialOrder": 67,
+    "charAssetIds": [
+      "158",
+      "159",
+      "160",
+      "161"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_068",
+    "bossOrder": 68,
+    "name": "地府判官试炼",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 156,
+    "notes": "剧情试炼Boss：寇善人还魂案的阴司试炼。",
+    "trialOrder": 68,
+    "charAssetIds": [
+      "019",
+      "162",
+      "163",
+      "164",
+      "165",
+      "166"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_069",
+    "bossOrder": 69,
+    "name": "凌云渡接引尊者",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 158,
+    "notes": "仙佛试炼Boss：凌云渡脱胎换骨前的接引考验。",
+    "trialOrder": 69,
+    "charAssetIds": [
+      "167",
+      "168",
+      "169",
+      "170",
+      "171",
+      "172",
+      "173"
+    ],
+    "skillIds": [
+      "boss_skill_cleanse"
+    ]
+  },
+  {
+    "id": "boss_070",
+    "bossOrder": 70,
+    "name": "金山大仙试炼",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 160,
+    "notes": "原著相关Boss：灵山前金山大仙试炼。",
+    "trialOrder": 70,
+    "charAssetIds": [
+      "084",
+      "034",
+      "022",
+      "005",
+      "165",
+      "166"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_071",
+    "bossOrder": 71,
+    "name": "阿傩尊者",
+    "weaponId": "weapon_magic_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 162,
+    "notes": "原著人物Boss：无字真经关的索钵尊者。",
+    "trialOrder": 71,
+    "charAssetIds": [
+      "174",
+      "175",
+      "172",
+      "173"
+    ],
+    "skillIds": [
+      "boss_skill_weaken",
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_072",
+    "bossOrder": 72,
+    "name": "伽叶尊者",
+    "weaponId": "weapon_magic_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 164,
+    "notes": "原著人物Boss：复求有字经关的传经尊者。",
+    "trialOrder": 72,
+    "charAssetIds": [
+      "176",
+      "177",
+      "172",
+      "173"
+    ],
+    "skillIds": [
+      "boss_skill_silence",
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_073",
+    "bossOrder": 73,
+    "name": "老鼋",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 166,
+    "notes": "原著人物Boss：通天河老鼋旧约。",
+    "trialOrder": 73,
+    "charAssetIds": [
+      "070",
+      "178"
+    ],
+    "skillIds": [
+      "boss_skill_suppress",
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_074",
+    "bossOrder": 74,
+    "name": "老鼋",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 168,
+    "notes": "原著人物Boss：老鼋翻经强化。",
+    "trialOrder": 74,
+    "charAssetIds": [
+      "070",
+      "178"
+    ],
+    "skillIds": [
+      "boss_skill_silence"
+    ]
+  },
+  {
+    "id": "boss_075",
+    "bossOrder": 75,
+    "name": "经卷水厄",
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 170,
+    "notes": "灾厄化身Boss：经卷湿损之劫。",
+    "trialOrder": 75,
+    "charAssetIds": [
+      "179",
+      "180",
+      "106",
+      "181"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_076",
+    "bossOrder": 76,
+    "name": "晒经石灵",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 172,
+    "notes": "剧情试炼Boss：晒经石留痕。",
+    "trialOrder": 76,
+    "charAssetIds": [
+      "182",
+      "179",
+      "183",
+      "048"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_077",
+    "bossOrder": 77,
+    "name": "长安群魔余念",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 174,
+    "notes": "剧情试炼Boss：归唐路上诸妖余念。",
+    "trialOrder": 77,
+    "charAssetIds": [
+      "087",
+      "184",
+      "185",
+      "092",
+      "186",
+      "187"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_078",
+    "bossOrder": 78,
+    "name": "水陆法会心魔",
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 176,
+    "notes": "剧情试炼Boss：太宗迎经水陆法会心魔。",
+    "trialOrder": 78,
+    "charAssetIds": [
+      "106",
+      "188",
+      "153",
+      "189",
+      "101",
+      "092"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_079",
+    "bossOrder": 79,
+    "name": "九九归一劫",
+    "weaponId": "wk_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 178,
+    "notes": "终章试炼Boss：功德圆满前的九九归一劫。",
+    "trialOrder": 79,
+    "charAssetIds": [
+      "003",
+      "003",
+      "190",
+      "191",
+      "192"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_080",
+    "bossOrder": 80,
+    "name": "八部天龙试炼",
+    "weaponId": "wk_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 180,
+    "notes": "仙佛试炼Boss：八部加封前的天龙试炼。",
+    "trialOrder": 80,
+    "charAssetIds": [
+      "193",
+      "194",
+      "130",
+      "098",
+      "165",
+      "166"
+    ],
+    "skillIds": [
+      "boss_skill_cleanse"
+    ]
+  },
+  {
+    "id": "boss_081",
+    "bossOrder": 81,
+    "name": "斗战胜佛心魔",
+    "weaponId": "wk_1",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 182,
+    "notes": "终章试炼Boss：取经归真的斗战心魔。",
+    "trialOrder": 81,
+    "charAssetIds": [
+      "195",
+      "196",
+      "197",
+      "198",
+      "101",
+      "092"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_hgs_001",
+    "bossOrder": 101,
+    "name": "蝎子精",
+    "useNameTextVisual": true,
+    "weaponId": "weapon_heavy_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 10,
+    "notes": "花果山擂台赛第一幕Boss；Spine完成前使用名字文字占位。",
+    "charAssetIds": [
+      "096",
+      "034",
+      "124",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_shield"
+    ]
+  },
+  {
+    "id": "boss_hgs_002",
+    "bossOrder": 102,
+    "name": "穷奇",
+    "useNameTextVisual": true,
+    "weaponId": "weapon_long_blue_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 10,
+    "notes": "花果山擂台赛第二幕Boss；Spine完成前使用名字文字占位。",
+    "charAssetIds": [
+      "052",
+      "080",
+      "092",
+      "017"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  },
+  {
+    "id": "boss_hgs_003",
+    "bossOrder": 103,
+    "name": "山大王",
+    "useNameTextVisual": true,
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 10,
+    "notes": "花果山擂台赛第三幕Boss；Spine完成前使用名字文字占位。",
+    "charAssetIds": [
+      "067",
+      "137",
+      "092",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_enrage"
+    ]
+  },
+  {
+    "id": "boss_hgs_004",
+    "bossOrder": 104,
+    "name": "夜叉",
+    "useNameTextVisual": true,
+    "weaponId": "weapon_magic_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 10,
+    "notes": "花果山擂台赛第四幕Boss；Spine完成前使用名字文字占位。",
+    "charAssetIds": [
+      "134",
+      "121",
+      "092",
+      "017"
+    ],
+    "skillIds": [
+      "boss_skill_summon"
+    ]
+  },
+  {
+    "id": "boss_hgs_005",
+    "bossOrder": 105,
+    "name": "阎罗",
+    "useNameTextVisual": true,
+    "weaponId": "weapon_ranged_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 10,
+    "notes": "花果山擂台赛第五幕Boss；Spine完成前使用名字文字占位。",
+    "charAssetIds": [
+      "061",
+      "065",
+      "124",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_weaken"
+    ]
+  },
+  {
+    "id": "boss_hgs_006",
+    "bossOrder": 106,
+    "name": "牛魔王",
+    "useNameTextVisual": true,
+    "weaponId": "weapon_magic_orange_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 10,
+    "notes": "花果山擂台赛第六幕Boss；Spine完成前使用名字文字占位。",
+    "charAssetIds": [
+      "003",
+      "025",
+      "092",
+      "017"
+    ],
+    "skillIds": [
+      "boss_skill_self_heal"
+    ]
+  },
+  {
+    "id": "boss_hgs_007",
+    "bossOrder": 107,
+    "name": "二郎神",
+    "useNameTextVisual": true,
+    "weaponId": "weapon_long_purple_01",
+    "hpStageMul": 1,
+    "hpPersonalMul": 1,
+    "moveSpeedPercent": 45,
+    "riceReward": 10,
+    "notes": "花果山擂台赛第七幕Boss；Spine完成前使用名字文字占位。",
+    "charAssetIds": [
+      "030",
+      "132",
+      "124",
+      "059"
+    ],
+    "skillIds": [
+      "boss_skill_suppress"
+    ]
+  }
+]

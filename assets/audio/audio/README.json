@@ -1,0 +1,7 @@
+[
+  {
+    "__type__": "cc.TextAsset",
+    "_name": "README",
+    "text": "# Audio Directory Rules\n\nDo not place audio files directly in this directory.\n\nUse:\n\n- `bgm/`: looping or long background music.\n- `sfx/`: short sound effects.\n\nAudio should be referenced through audio configuration before being used by runtime managers.\n"
+  }
+]

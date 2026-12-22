@@ -1,0 +1,18 @@
+# Cocos Creator 自动生成的缓存、构建产物与本地配置
+/library/
+/temp/
+/local/
+/build/
+/profiles/
+
+# Android 原生工程中自动生成的资源
+/native/engine/android/**/*/assets
+
+# 依赖目录
+/node_modules/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

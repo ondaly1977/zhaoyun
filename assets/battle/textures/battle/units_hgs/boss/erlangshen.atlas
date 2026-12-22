@@ -1,0 +1,27 @@
+
+erlangshen.png
+size: 133, 223
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+eye-二郎神
+  rotate: true
+  xy: 2, 2
+  size: 34, 66
+  orig: 36, 68
+  offset: 1, 1
+  index: -1
+二郎神
+  rotate: false
+  xy: 2, 38
+  size: 86, 183
+  orig: 86, 183
+  offset: 0, 0
+  index: -1
+武器-二郎神
+  rotate: false
+  xy: 90, 32
+  size: 41, 189
+  orig: 44, 191
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bgm_loby",
+    "scene": "lobby",
+    "type": "bgm",
+    "resourcePath": "audio/bgm/bgm_loby",
+    "loop": true,
+    "durationSeconds": 24
+  },
+  {
+    "id": "bgm_battle",
+    "scene": "battle",
+    "type": "bgm",
+    "resourcePath": "audio/bgm/bgm_battle",
+    "loop": true,
+    "durationSeconds": 24
+  },
+  {
+    "id": "bgm_hgs",
+    "scene": "huaguoshanDefense",
+    "type": "bgm",
+    "resourcePath": "audio/bgm/bgm_hgs",
+    "loop": true,
+    "durationSeconds": 24
+  }
+]

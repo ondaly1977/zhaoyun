@@ -1,0 +1,138 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "260f6362-b2fa-49fc-83d6-889a84c44d8e",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "ver": "1.0.22",
+      "uuid": "260f6362-b2fa-49fc-83d6-889a84c44d8e@6c48a",
+      "importer": "texture",
+      "displayName": "weapon_magic_blue_01",
+      "id": "6c48a",
+      "name": "texture",
+      "downloadMode": 0,
+      "duration": 0,
+      "subMetas": {},
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "260f6362-b2fa-49fc-83d6-889a84c44d8e",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      }
+    },
+    "f9941": {
+      "ver": "1.0.12",
+      "uuid": "260f6362-b2fa-49fc-83d6-889a84c44d8e@f9941",
+      "importer": "sprite-frame",
+      "displayName": "weapon_magic_blue_01",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "downloadMode": 0,
+      "duration": 0,
+      "subMetas": {},
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": -0.5,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 12,
+        "width": 41,
+        "height": 73,
+        "rawWidth": 46,
+        "rawHeight": 97,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -20.5,
+            -36.5,
+            0,
+            20.5,
+            -36.5,
+            0,
+            -20.5,
+            36.5,
+            0,
+            20.5,
+            36.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            2,
+            85,
+            43,
+            85,
+            2,
+            12,
+            43,
+            12
+          ],
+          "nuv": [
+            0.043478260869565216,
+            0.12371134020618557,
+            0.9347826086956522,
+            0.12371134020618557,
+            0.043478260869565216,
+            0.8762886597938144,
+            0.9347826086956522,
+            0.8762886597938144
+          ],
+          "minPos": [
+            -20.5,
+            -36.5,
+            0
+          ],
+          "maxPos": [
+            20.5,
+            36.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "260f6362-b2fa-49fc-83d6-889a84c44d8e@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      }
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "redirect": "260f6362-b2fa-49fc-83d6-889a84c44d8e@6c48a",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false
+  }
+}

@@ -1,0 +1,22 @@
+// @ts-nocheck
+// 逆向生成自 chunks:///_virtual/BajieWeaponSkill.ts（System.register 反编译，局部变量名已混淆）
+import { createForOfIteratorHelperLoose } from './babelHelpers';
+import { cclegacy } from 'cc';
+import { createWeaponSkillDamageSource } from './WeaponSkillTypes';
+import { BAJIE_HERO_UNIT_ID, BAJIE_DEFAULT_WEAPON_ID } from './BajieHero';
+
+const n = createForOfIteratorHelperLoose;
+const a = cclegacy;
+const t = createWeaponSkillDamageSource;
+const i = BAJIE_HERO_UNIT_ID;
+const o = BAJIE_DEFAULT_WEAPON_ID;
+
+var r = .06;
+var c = 2*Math.PI;
+
+function u(e,a,t,i,o){for(var u="sweep_back"===o,l=u?.55:0,s=[],d=0;d<i;d+=1){var p=c*d/i,h=Math.cos(p),f=Math.sin(p);s.push({directionX:h,directionY:f,launchDelaySeconds:l+d*r,travelSeconds:2.05})}if(u)for(var m,y=n(s);!(m=y()).done;){var v=m.value;v.directionX*=-1,v.directionY*=-1,v.launchDelaySeconds+=.05}return s.map((function(n){var i=n.directionX,o=n.directionY,r=n.launchDelaySeconds,c=n.travelSeconds;return{targetUid:null,startX:a,startY:t,endX:a+i*e.range,endY:t+o*e.range,directionX:i,directionY:o,launchDelaySeconds:r,travelSeconds:c}}))}
+function l(e,n,a,t,i,o){var r=i-a,c=o-t,u=e-a,l=n-t,s=r*r+c*c;if(s<=1e-6)return u*u+l*l;var d=(u*r+l*c)/s,p=e-(a+r*(d=Math.min(1,Math.max(0,d)))),h=n-(t+c*d);return p*p+h*h}
+
+export function executeBajieWeaponSkill(e,a,i,o,s){var d=e.getUnits(),p=e.getCombatSystem(),h=d.find((function(e){return e.uid===s}));if(!h)throw new Error("owner unit not found");for(var f,m=t(a),y=new Map,v=n(d);!(f=v()).done;){var M=f.value;"monster"===M.side&&y.set(M.uid,M)}var x=[],g=new Set,S=new Map,k=0,I=[],D=function(){var t=k+=1;e.scheduleTimer((function(){if(k===t){!function(){for(var e=0,n=I;e<n.length;e++)n[e].cancel();I.length=0}();var i=Array.from(S.entries()).map((function(e){return{uid:e[0],delayMs:e[1]}}));i.sort((function(e,n){return e.delayMs-n.delayMs}));for(var r,c=0,u=function(){var n=r.value,i=Math.max(n.delayMs,c+60),u=e.scheduleTimer((function(){t===k&&function(n){var t,i,r=y.get(n);if(r&&"monster"===r.side&&!(r.hp<=0)){var c=Math.max(1,Math.min(r.hp,e.calculateHeroSkillDamage(o,h,null!=(t=a.secondaryBaseDamage)?t:a.baseDamage,null!=(i=a.secondaryAttackMultiplier)?i:a.attackMultiplier))),u=r.position.x-h.position.x,l=r.position.y-h.position.y;p.applyDirectDamageWithKnockback(h,r,c,u,l,.95,m,!0)}}(n.uid)}),i/1e3);I.push(u),c=i},l=n(i);!(r=l()).done;)u()}}),0)},_=function(n){if(!(g.has(n.uid)||(g.add(n.uid),x.push({uid:n.uid,x:n.position.x,y:n.position.y,hp:n.hp,maxHp:n.maxHp}),n.hp<=0||"monster"!==n.side))){var t=Math.max(1,Math.min(n.hp,e.calculateHeroSkillDamage(o,h,a.baseDamage,a.attackMultiplier)));p.applyDirectDamage(h,n,t,m,!0)}},w=function(e,n){if(g.has(e.uid)){var a=S.get(e.uid),t=Math.max(0,n);void 0!==a&&a<=t||(S.set(e.uid,t),D())}},b=function(t,i,o,r,c,u){var s=1e3*Math.max(0,o+c),d=Math.max(1,1.5*(r-.2)),p=new Set,f=h.position,m=f.x,y=f.y,v=Math.max(.1,Math.min(a.range,8)),M=Math.max(.1,Math.min(a.hitWidth,1.2)/2),x=M*M;e.scheduleTimer((function(){var a=0,o=m,r=y;!function c(){for(var h,f=Math.min(1,a/d),M=Math.sin(Math.PI/2*f),g=m+t*v*M,S=y+i*v*M,k=n(e.getUnits());!(h=k()).done;){var I=h.value;if(!("monster"!==I.side||I.hp<=0||p.has(I.uid)))if(!(l(I.position.x,I.position.y,o,r,g,S)>x)){p.add(I.uid);var D=Math.max(0,s+1e3*a);u(I,D)}}f<1&&(o=g,r=S,a+=.08,e.scheduleTimer(c,.08))}()}),s/1e3)},W=Math.max(2,a.directionCount),A=Array.from({length:W},(function(e,n){return c*n/W})).map((function(e){return{x:Math.cos(e),y:Math.sin(e)}})),B=A.map((function(e){return{x:-e.x,y:-e.y}}));A.forEach((function(e,n){b(e.x,e.y,0,2.05,n*r,_)})),B.forEach((function(e,n){b(e.x,e.y,.55+.05,2.05,n*r,w)})),i.remainingCooldown=a.cooldownSeconds;var E=[].concat(u(a,h.position.x,h.position.y,W,"outward"),u(a,h.position.x,h.position.y,W,"sweep_back"));return{skillId:a.skillId,presentationId:a.presentationId,ownerUid:h.uid,ownerUnitId:a.ownerHeroUnitId,groupId:o,projectiles:E,targetUnits:x.map((function(e){var n=y.get(e.uid);return n?{uid:e.uid,x:e.x,y:e.y,cellX:n.cell.x,cellY:n.cell.y}:{uid:e.uid,x:e.x,y:e.y,cellX:Math.round(e.x),cellY:Math.round(e.y)}}))}}
+
+export const BAJIE_WEAPON_SKILL_CONFIG = {skillId:"eq_skill_weapon_bajie_boss_slam",displayName:"九齿旋风",presentationId:"bajieOrbitSlam",ownerHeroUnitId:i,triggerWeaponId:o,cooldownSeconds:15,initialDelaySeconds:10.6,directionCount:12,range:720,hitWidth:52,baseDamage:210,attackMultiplier:4.6,secondaryBaseDamage:110,secondaryAttackMultiplier:2.4};

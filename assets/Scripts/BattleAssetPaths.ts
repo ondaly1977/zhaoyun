@@ -1,0 +1,7 @@
+// @ts-nocheck
+// 逆向生成自 chunks:///_virtual/BattleAssetPaths.ts（System.register 反编译，局部变量名已混淆）
+import { cclegacy } from 'cc';
+
+const t = cclegacy;
+
+export const BattleAssetPaths = {board:{addTile:"textures/battle/board/tile_add/spriteFrame",emptyTile:"textures/battle/board/tile_empty/spriteFrame",blueTile:"textures/battle/board/tile_blue/spriteFrame",purpleTile:"textures/battle/board/tile_purple/spriteFrame",yellowTile:"textures/battle/board/tile_yellow/spriteFrame",gengTile:"textures/battle/board/tile_geng/spriteFrame",orangeTile:"textures/battle/board/tile_orange/spriteFrame",goldTile:"textures/battle/units_hgs/tile_gold/spriteFrame"},units:{bowArrow:"textures/battle/units/bow_arrow_normal/spriteFrame"},ui:{summonButtonGray:"textures/ui/common/btn_enlist_gray/spriteFrame",summonButtonFill:"textures/ui/common/btn_enlist/spriteFrame",handDragPathLine:"textures/ui/common/line_01/spriteFrame",handDragPathArrow:"textures/ui/common/line_02/spriteFrame",handDragPathTarget:"textures/ui/common/line_03/spriteFrame",sleepZ:"textures/battle/board/sleep/spriteFrame",waveTipBackground:"textures/ui/common/tipsbg02/spriteFrame",tipsBackground:"textures/ui/common/tipsbg02/spriteFrame",startItemTipBackground:"textures/ui/common/tipsbg02/spriteFrame",mvp:"textures/ui/common/mvp/spriteFrame"},effects:{handMergeArrow:"textures/battle/effects/effect_smoke2/spriteFrame",levelUpArrow:"textures/battle/effects/arrow/spriteFrame"},backgrounds:{battlePrefix:"textures/backgrounds/bg_battle"}};

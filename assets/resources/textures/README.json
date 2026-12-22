@@ -1,0 +1,7 @@
+[
+  {
+    "__type__": "cc.TextAsset",
+    "_name": "README",
+    "text": "# Texture Directory Rules\n\nDo not place images directly in this directory.\n\nUse:\n\n- `ui/`: UI images.\n- `battle/`: battle board, units, terrain, and battle effect textures.\n- `backgrounds/`: full-screen or large background art.\n- `placeholder/`: temporary development images only.\n\nAll production UI images must be bound through editable UI prefabs.\n"
+  }
+]

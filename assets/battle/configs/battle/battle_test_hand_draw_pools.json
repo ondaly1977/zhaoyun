@@ -1,0 +1,108 @@
+{
+  "categoryWeights": [
+    {
+      "category": "testHeroChar",
+      "weight": 100
+    }
+  ],
+  "pools": {
+    "testHeroChar": [
+      {
+        "unitId": "hero_char_wu",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_kong",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_bajie_ba",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_bajie_jie",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_shaseng_seng",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_shaseng_sha",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_weizheng_wei",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_weizheng_zheng",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_tian_yangjian_jian",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_tian_yangjian_yang",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_tian_nezha_ne",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_tian_nezha_zha",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_tian_change_chang",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_tian_change_e",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_lijing_jing",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_di_lijing_li",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_yanwang_yan",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_yanwang_wang",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_mengpo_meng",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_mengpo_po",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_niutou_niu",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_niutou_tou",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_mamian_ma",
+        "weight": 25
+      },
+      {
+        "unitId": "hero_char_youming_mamian_mian",
+        "weight": 25
+      }
+    ]
+  }
+}
