@@ -2034,6 +2034,8 @@ export class LobbyPageController extends Component {
         }))
     }
     ensureStartTransitionCover() {
+        // 隐藏开始游戏的黑色过渡遮罩（StartTransitionCover），不再创建/显示
+        return null;
         var t;
         if(null!=(t=this.startTransitionCover)&&t.isValid){
             var e,n=this.startTransitionCover,i=null!=(e=n.getComponent(k))?e:n.addComponent(k),a=n.getComponent(p),r=n.getComponent(L);

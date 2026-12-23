@@ -18,6 +18,7 @@ import { JingdongAssignmentService } from './JingdongAssignmentService';
 import { BattleDynamicAssistService } from './BattleDynamicAssistService';
 import { BattleRemoteControlService } from './BattleRemoteControlService';
 import { BattleLoadoutProvider } from './BattleLoadoutProvider';
+import { AvatarService } from './AvatarService';
 
 const t = asyncToGenerator;
 const r = regeneratorRuntime;
@@ -441,10 +442,10 @@ export class BattleSceneFlow {
         return e.apply(this,arguments)
     }
     getLevelIntroRunSpritePath() {
-        return this.deps.getRunConfig().chapterId===P?"textures/battle/units_hgs/houzi_run/spriteFrame":"textures/ui/common/ts_run/spriteFrame"
+        return this.deps.getRunConfig().chapterId===P?"textures/battle/units_hgs/houzi_run/spriteFrame":(AvatarService.getSelectedSkinRunSheetPath()||"textures/ui/common/ts_run/spriteFrame")
     }
     getLevelIntroRunFrames(e) {
-        return this.deps.getRunConfig().chapterId!==P?[e]:this.createFullGridSequenceFrames(e,3,1)
+        return this.deps.getRunConfig().chapterId!==P?this.createFullGridSequenceFrames(e,6,1):this.createFullGridSequenceFrames(e,3,1)
     }
     getLevelIntroRunVisualSize(e) {
         return this.deps.getRunConfig().chapterId!==P?{
@@ -554,12 +555,12 @@ export class BattleSceneFlow {
     applyBattleBackground(e) {
         var t,r,n,i,s,o=this.deps.backgroundRoot;
         if(o){
-            var l=this.deps.context.pageRoot.getComponent(c),u=null!=(t=o.getComponent(c))?t:o.addComponent(c),p=d.getVisibleSize(),g=this.getWideScreenReferenceWidth(),f=Math.max(720,g,p.width,null!=(r=null==l?void 0:l.contentSize.width)?r:0,u.contentSize.width),v=Math.max(1560,p.height,null!=(n=null==l?void 0:l.contentSize.height)?n:0,u.contentSize.height);
+            var l=this.deps.context.pageRoot.getComponent(c),u=null!=(t=o.getComponent(c))?t:o.addComponent(c),p=d.getVisibleSize(),g=this.getWideScreenReferenceWidth(),f=Math.max(720,g,p.width,null!=(r=null==l?void 0:l.contentSize.width)?r:0,u.contentSize.width),v=p.width>p.height?p.height:Math.max(1560,p.height,null!=(n=null==l?void 0:l.contentSize.height)?n:0,u.contentSize.height);
             u.setContentSize(f,v);
             var w=o.getChildByName(W);
             w||(w=new a(W),o.addChild(w)),w.setPosition(new h(0,0,0));
             var m=null!=(i=w.getComponent(c))?i:w.addComponent(c),y=null!=(s=w.getComponent(R))?s:w.addComponent(R);
-            y.sizeMode=R.SizeMode.CUSTOM,y.spriteFrame=e,this.levelIntroTransitionActive&&(this.battleBackgroundOriginalColor||(this.battleBackgroundOriginalColor=y.color.clone()),y.color=new Color(0,0,0,255)),m.setContentSize(f,v),w.setSiblingIndex(0)
+            y.sizeMode=R.SizeMode.CUSTOM,y.spriteFrame=e,y.color=new Color(150,150,150,255),this.levelIntroTransitionActive&&(this.battleBackgroundOriginalColor=y.color.clone(),y.color=new Color(0,0,0,255)),m.setContentSize(f,v),w.setSiblingIndex(0)
         }
     }
     getWideScreenReferenceWidth() {

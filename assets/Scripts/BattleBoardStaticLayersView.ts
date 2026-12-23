@@ -356,7 +356,9 @@ export class BattleBoardStaticLayersView {
         var u=this.deps.getTangSengSpriteFrame();
         if(u){
             var p=g.addComponent(o);
-            p.spriteFrame=u,p.sizeMode=o.SizeMode.CUSTOM
+            p.spriteFrame=u,p.sizeMode=o.SizeMode.CUSTOM;
+            // 皮肤跑动帧(207x256)内容比原来的坐姿图大，按原显示大小归一（高度约与旧图一致）
+            this.deps.ensureTransform(g,145,179)
         }return this.startTangSengBreathing(g),a
     }
     renderTextCoreLayer(e,t) {

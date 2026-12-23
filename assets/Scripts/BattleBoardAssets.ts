@@ -10,6 +10,7 @@ import { BattleHeroDefaultWeaponAssets } from './BattleHeroDefaultWeaponAssets';
 import { ResourceLoadCache } from './ResourceLoadCache';
 import { HUAGUOSHAN_MONSTER_LABEL_PREFIX } from './BattleModeConstants';
 import { getHuaguoshanPlayerUnitSpritePath } from './HuaguoshanPlayerUnitScaling';
+import { AvatarService } from './AvatarService';
 
 const t = extendsHelper;
 const r = createForOfIteratorHelperLoose;
@@ -62,7 +63,7 @@ export class BattleBoardAssets {
     [key: string]: any;
     static [key: string]: any;
     constructor() {
-        this.heartSpriteFrame=null,this.enemyHpBlackSpriteFrame=null,this.enemyHpRedSpriteFrame=null,this.enemyHpShieldSpriteFrame=null,this.enemyHpWhiteSpriteFrame=null,this.enemyHpBarPrefab=null,this.enemySpriteFrames=new Map,this.enemyAnimationFrames=new Map,this.bossCharSpriteFrames=new Map,this.huaguoshanBossSkeletonData=new Map,this.enemyExitSpriteFrame=null,this.coreSpriteFrame=null,this.enemySpawnArrowSpriteFrame=null,this.groundDecorationSpriteFrames=[],this.tangsengSpriteFrame=null,this.tangsengAlertSpriteFrame=null,this.tangsengAttackSpriteFrame=null,this.tangsengRunSpriteFrame=null,this.tangsengRunFrames=[],this.dangerousTextSpriteFrame=null,this.enemySpawnBubbleTextSpriteFrame=null,this.tangsengWarningBubbleTextSpriteFrame=null,this.unitShadowSpriteFrame=null,this.bowArrowSpriteFrame=null,this.sleepZSpriteFrame=null,this.enemyDeathSmokeSpriteFrame=null,this.enemyDeathSmokeFrames=[],this.bossCellCoverSmokeSpriteFrame=null,this.bossCellCoverSmokeFrames=[],this.bossSkillEffectSpriteFrame=null,this.bossSkillEffectFrames=[],this.huaguoshanEnemyDeathBlackSpriteFrame=null,this.enemyHitBloodSpriteFrame=null,this.enemyHitBloodFrames=[],this.impactHitFrames=[],this.hammerHitSpriteFrame=null,this.bowHitSpriteFrame=null,this.qiangHitSpriteFrame=null,this.heroHammerShockwaveSpriteFrame=null,this.criticalHitSpriteFrame=null,this.leafDebrisSpriteFrame=null,this.knifeHitSpriteFrame=null,this.dizzyEffectSpriteFrame=null,this.kunxianEffectSpriteFrame=null,this.shenfengEffectFrames=[],this.thunderStrikeEffectFrames=[],this.burningEffectFrames=[],this.zhaohunBannerEffectFrames=[],this.levelUpArrowSpriteFrame=null,this.heroComposeEffectSpriteFrame=null,this.heroComposeEffectFrames=[],this.levelUpComposeEffectFrames=[],this.heroComposeTextSpriteFrame=null,this.bossStatusDebuffBubbleSpriteFrame=null,this.bossStatusBuffBubbleSpriteFrame=null,this.callOutBossAngerBubbleSpriteFrame=null,this.pantaoSpriteFrame=null,this.huaguoshanDrumSpriteFrame=null,this.huaguoshanDrumFrames=[],this.playerUnitSpriteFrames=new Map,this.playerUnitAnimationFrames=new Map,this.heartSpriteLoading=!1,this.enemyHpSpritesLoading=!1,this.enemySpritesLoading=new Set,this.enemySpriteLoadFailures=new Set,this.bossCharSpritesLoading=new Set,this.huaguoshanBossSkeletonDataLoading=new Set,this.enemyExitSpriteLoading=!1,this.enemyExitSpritePath=A,this.coreSpriteLoading=!1,this.coreSpritePath="",this.enemySpawnArrowSpriteLoading=!1,this.groundDecorationSpritesLoading=!1,this.tangsengSpriteLoading=!1,this.tangsengAlertSpriteLoading=!1,this.tangsengAttackSpriteLoading=!1,this.tangsengRunSpriteLoading=!1,this.tangsengRunSpritePath=w,this.tangsengRunSpriteVersion=0,this.dangerousTextSpriteLoading=!1,this.enemySpawnBubbleTextSpriteLoading=!1,this.tangsengWarningBubbleTextSpriteLoading=!1,this.unitShadowSpriteLoading=!1,this.bowArrowSpriteLoading=!1,this.sleepZSpriteLoading=!1,this.enemyDeathSmokeLoading=!1,this.bossCellCoverSmokeLoading=!1,this.bossSkillEffectLoading=!1,this.huaguoshanEnemyDeathBlackLoading=!1,this.enemyHitBloodLoading=!1,this.impactHitLoading=!1,this.hammerHitLoading=!1,this.bowHitLoading=!1,this.qiangHitLoading=!1,this.heroHammerShockwaveLoading=!1,this.criticalHitSpriteLoading=!1,this.leafDebrisLoading=!1,this.knifeHitLoading=!1,this.dizzyEffectLoading=!1,this.kunxianEffectLoading=!1,this.shenfengEffectLoading=!1,this.thunderStrikeEffectLoading=!1,this.burningEffectLoading=!1,this.zhaohunBannerEffectLoading=!1,this.levelUpArrowLoading=!1,this.heroComposeEffectLoading=!1,this.levelUpComposeEffectLoading=!1,this.heroComposeTextLoading=!1,this.bossStatusDebuffBubbleLoading=!1,this.bossStatusBuffBubbleLoading=!1,this.callOutBossAngerBubbleLoading=!1,this.pantaoSpriteLoading=!1,this.huaguoshanDrumLoading=!1,this.playerUnitSpritesLoading=new Set,this.boardTileAssets=new p,this.attackEffectAssets=new l,this.heroDefaultWeaponAssets=new d,this.spriteLoadedCallbacks=new Map,this.disposed=!1
+        this.heartSpriteFrame=null,this.enemyHpBlackSpriteFrame=null,this.enemyHpRedSpriteFrame=null,this.enemyHpShieldSpriteFrame=null,this.enemyHpWhiteSpriteFrame=null,this.enemyHpBarPrefab=null,this.enemySpriteFrames=new Map,this.enemyAnimationFrames=new Map,this.bossCharSpriteFrames=new Map,this.huaguoshanBossSkeletonData=new Map,this.enemyExitSpriteFrame=null,this.coreSpriteFrame=null,this.enemySpawnArrowSpriteFrame=null,this.groundDecorationSpriteFrames=[],this.tangsengSpriteFrame=null,this.tangsengAlertSpriteFrame=null,this.tangsengAttackSpriteFrame=null,this.tangsengRunSpriteFrame=null,this.tangsengRunFrames=[],this.dangerousTextSpriteFrame=null,this.enemySpawnBubbleTextSpriteFrame=null,this.tangsengWarningBubbleTextSpriteFrame=null,this.unitShadowSpriteFrame=null,this.bowArrowSpriteFrame=null,this.sleepZSpriteFrame=null,this.enemyDeathSmokeSpriteFrame=null,this.enemyDeathSmokeFrames=[],this.bossCellCoverSmokeSpriteFrame=null,this.bossCellCoverSmokeFrames=[],this.bossSkillEffectSpriteFrame=null,this.bossSkillEffectFrames=[],this.huaguoshanEnemyDeathBlackSpriteFrame=null,this.enemyHitBloodSpriteFrame=null,this.enemyHitBloodFrames=[],this.impactHitFrames=[],this.hammerHitSpriteFrame=null,this.bowHitSpriteFrame=null,this.qiangHitSpriteFrame=null,this.heroHammerShockwaveSpriteFrame=null,this.criticalHitSpriteFrame=null,this.leafDebrisSpriteFrame=null,this.knifeHitSpriteFrame=null,this.dizzyEffectSpriteFrame=null,this.kunxianEffectSpriteFrame=null,this.shenfengEffectFrames=[],this.thunderStrikeEffectFrames=[],this.burningEffectFrames=[],this.zhaohunBannerEffectFrames=[],this.levelUpArrowSpriteFrame=null,this.heroComposeEffectSpriteFrame=null,this.heroComposeEffectFrames=[],this.levelUpComposeEffectFrames=[],this.heroComposeTextSpriteFrame=null,this.bossStatusDebuffBubbleSpriteFrame=null,this.bossStatusBuffBubbleSpriteFrame=null,this.callOutBossAngerBubbleSpriteFrame=null,this.pantaoSpriteFrame=null,this.huaguoshanDrumSpriteFrame=null,this.huaguoshanDrumFrames=[],this.playerUnitSpriteFrames=new Map,this.playerUnitAnimationFrames=new Map,this.heartSpriteLoading=!1,this.enemyHpSpritesLoading=!1,this.enemySpritesLoading=new Set,this.enemySpriteLoadFailures=new Set,this.bossCharSpritesLoading=new Set,this.huaguoshanBossSkeletonDataLoading=new Set,this.enemyExitSpriteLoading=!1,this.enemyExitSpritePath=A,this.coreSpriteLoading=!1,this.coreSpritePath="",this.enemySpawnArrowSpriteLoading=!1,this.groundDecorationSpritesLoading=!1,this.tangsengSpriteLoading=!1,this.tangsengAlertSpriteLoading=!1,this.tangsengAttackSpriteLoading=!1,this.tangsengRunSpriteLoading=!1,this.tangsengRunSpritePath=w,this.tangsengRunSpriteVersion=0,this.tangsengSkinFrames=[],this.tangsengSkinFramesLoading=!1,this.dangerousTextSpriteLoading=!1,this.enemySpawnBubbleTextSpriteLoading=!1,this.tangsengWarningBubbleTextSpriteLoading=!1,this.unitShadowSpriteLoading=!1,this.bowArrowSpriteLoading=!1,this.sleepZSpriteLoading=!1,this.enemyDeathSmokeLoading=!1,this.bossCellCoverSmokeLoading=!1,this.bossSkillEffectLoading=!1,this.huaguoshanEnemyDeathBlackLoading=!1,this.enemyHitBloodLoading=!1,this.impactHitLoading=!1,this.hammerHitLoading=!1,this.bowHitLoading=!1,this.qiangHitLoading=!1,this.heroHammerShockwaveLoading=!1,this.criticalHitSpriteLoading=!1,this.leafDebrisLoading=!1,this.knifeHitLoading=!1,this.dizzyEffectLoading=!1,this.kunxianEffectLoading=!1,this.shenfengEffectLoading=!1,this.thunderStrikeEffectLoading=!1,this.burningEffectLoading=!1,this.zhaohunBannerEffectLoading=!1,this.levelUpArrowLoading=!1,this.heroComposeEffectLoading=!1,this.levelUpComposeEffectLoading=!1,this.heroComposeTextLoading=!1,this.bossStatusDebuffBubbleLoading=!1,this.bossStatusBuffBubbleLoading=!1,this.callOutBossAngerBubbleLoading=!1,this.pantaoSpriteLoading=!1,this.huaguoshanDrumLoading=!1,this.playerUnitSpritesLoading=new Set,this.boardTileAssets=new p,this.attackEffectAssets=new l,this.heroDefaultWeaponAssets=new d,this.spriteLoadedCallbacks=new Map,this.disposed=!1
     }
     chooseRandomBoardTileVariant() {
         this.boardTileAssets.chooseRandomBoardTileVariant()
@@ -71,7 +72,7 @@ export class BattleBoardAssets {
         this.boardTileAssets.useHuaguoshanBoardTile()
     }
     useDefaultTangSengRunSprite() {
-        this.setTangSengRunSpritePath(w)
+        this.setTangSengRunSpritePath(AvatarService.getSelectedSkinRunSheetPath() || w)
     }
     useHuaguoshanRunSprite() {
         this.setTangSengRunSpritePath(E)
@@ -252,14 +253,40 @@ export class BattleBoardAssets {
     ensureUnitShadowSpriteFrame(e) {
         this.ensureSpriteFrame("unit shadow sprite","textures/battle/board/tile_shadow/spriteFrame","unitShadowSpriteFrame","unitShadowSpriteLoading",e)
     }
+    ensureTangSengSkinFrames(e) {
+        var t=this;
+        if(this.disposed)return;
+        if(this.tangsengSkinFrames&&this.tangsengSkinFrames.length>0){
+            e();return
+        }this.addSpriteLoadedCallback("tangsengSkinFrames",e);
+        if(this.tangsengSkinFramesLoading)return;
+        this.tangsengSkinFramesLoading=!0;
+        var p=AvatarService.getSelectedSkinRunSheetPath();
+        f.loadSpriteFrame(p,(function(r,i){
+            if(!t.disposed){
+                t.tangsengSkinFramesLoading=!1;
+                if(r||!i)return console.warn("[BattleBoardAssets] Failed to load Tang Seng skin sheet: "+p,r),void t.spriteLoadedCallbacks.delete("tangsengSkinFrames");
+                t.tangsengSkinFrames=t.createFullGridSequenceFrames(i,6,1),t.flushSpriteLoadedCallbacks("tangsengSkinFrames")
+            }
+        }))
+    }
     ensureTangSengSpriteFrame(e) {
-        this.ensureSpriteFrame("Tang Seng sprite","textures/ui/common/ts_sit/spriteFrame","tangsengSpriteFrame","tangsengSpriteLoading",e)
+        var t=this;
+        this.ensureTangSengSkinFrames((function(){
+            t.tangsengSpriteFrame=t.tangsengSkinFrames[2]||t.tangsengSkinFrames[0],e()
+        }))
     }
     ensureTangSengAlertSpriteFrame(e) {
-        this.ensureSpriteFrame("Tang Seng alert sprite","textures/ui/common/ts_sit2/spriteFrame","tangsengAlertSpriteFrame","tangsengAlertSpriteLoading",e)
+        var t=this;
+        this.ensureTangSengSkinFrames((function(){
+            t.tangsengAlertSpriteFrame=t.tangsengSkinFrames[0],e()
+        }))
     }
     ensureTangSengAttackSpriteFrame(e) {
-        this.ensureSpriteFrame("Tang Seng attack sprite","textures/ui/common/ts_attack/spriteFrame","tangsengAttackSpriteFrame","tangsengAttackSpriteLoading",e)
+        var t=this;
+        this.ensureTangSengSkinFrames((function(){
+            t.tangsengAttackSpriteFrame=t.tangsengSkinFrames[5]||t.tangsengSkinFrames[0],e()
+        }))
     }
     ensureTangSengRunSpriteFrame(e) {
         var t=this;
@@ -272,7 +299,7 @@ export class BattleBoardAssets {
                 f.loadSpriteFrame(a,(function(e,i){
                     if(!t.disposed&&s===t.tangsengRunSpriteVersion){
                         if(t.tangsengRunSpriteLoading=!1,e||!i)return console.warn("[BattleBoardAssets] Failed to load Tang Seng run sprite: "+a,e),void t.spriteLoadedCallbacks.delete(r);
-                        t.tangsengRunSpriteFrame=i,t.tangsengRunFrames=a===E?t.createFullGridSequenceFrames(i,3,1):[i],t.flushSpriteLoadedCallbacks(r)
+                        t.tangsengRunSpriteFrame=i,t.tangsengRunFrames=a===E?t.createFullGridSequenceFrames(i,3,1):a===AvatarService.getSelectedSkinRunSheetPath()?t.createFullGridSequenceFrames(i,6,1):[i],t.flushSpriteLoadedCallbacks(r)
                     }
                 }))
             }

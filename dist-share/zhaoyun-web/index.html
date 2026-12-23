@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
 
-    <title>Cocos Creator | CocosGame</title>
+    <title>CocosGame</title>
 
     <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true"/>
     <meta name="apple-mobile-web-app-capable" content="yes"/>
     <meta name="mobile-web-app-capable" content="yes"/>
     <meta name="full-screen" content="yes"/>
-    <meta name="screen-orientation" content="portrait"/>
+    <meta name="screen-orientation" content="landscape"/>
     <meta name="x5-fullscreen" content="true"/>
     <meta name="360-fullscreen" content="true"/>
 
@@ -21,16 +21,11 @@
     <link rel="icon" href="favicon.ico"/>
   </head>
   <body>
-    <h1 class="header">CocosGame</h1>
-
-    <div id="GameDiv" cc_exact_fit_screen="false" style="width: 1280px; height: 960px;">
+    <div id="GameDiv" cc_exact_fit_screen="true">
       <div id="Cocos3dGameContainer">
-        <canvas id="GameCanvas" width="1280" height="960" tabindex="99"></canvas>
+        <canvas id="GameCanvas" tabindex="99"></canvas>
       </div>
     </div>
-    <p class="footer">
-      Created with <a href="https://www.cocos.com/products" title="Cocos Creator">Cocos Creator</a>
-    </p>
     <!-- Polyfills bundle. -->
 
 <script src="src/polyfills.bundle.js" charset="utf-8"> </script>    
@@ -45,5 +40,18 @@
 <script>
     System.import('./index.js').catch(function(err) { console.error(err); })
 </script>
+
+    <script>
+      // 浏览器窗口尺寸/比例变化后重新按新的可见尺寸布局（16:9、16:10、竖屏都可自适应）
+      (function () {
+        var w = window.innerWidth, h = window.innerHeight, timer = 0;
+        window.addEventListener('resize', function () {
+          clearTimeout(timer);
+          timer = setTimeout(function () {
+            if (window.innerWidth !== w || window.innerHeight !== h) window.location.reload();
+          }, 400);
+        });
+      })();
+    </script>
   </body>
 </html>

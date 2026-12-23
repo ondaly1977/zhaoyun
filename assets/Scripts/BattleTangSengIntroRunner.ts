@@ -250,9 +250,9 @@ export class BattleTangSengIntroRunner {
     getRunVisualMetrics() {
         var e=this.deps.getTangSengRunSpriteFrames();
         if(e.length>1){
-            var t=e[0];
+            var t=e[0],w=(null==t?void 0:t.originalSize.width)||(null==t?void 0:t.rect.width)||89,h=(null==t?void 0:t.originalSize.height)||(null==t?void 0:t.rect.height)||122;
             return{
-                width:(null==t?void 0:t.originalSize.width)||(null==t?void 0:t.rect.width)||89,height:(null==t?void 0:t.originalSize.height)||(null==t?void 0:t.rect.height)||122,scale:.637
+                width:w,height:h,scale:w>156?.637*122/h:.637
             }
         }return{
             width:89,height:122,scale:.637
